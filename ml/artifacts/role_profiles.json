@@ -1,0 +1,3019 @@
+{
+  "AI / LLM Engineering": {
+    "role_family": "AI / LLM Engineering",
+    "job_count": 412,
+    "median_salary_usd": 203000,
+    "p25_salary_usd": 165000,
+    "p75_salary_usd": 240000,
+    "avg_skills_required": 11.1,
+    "skills": [
+      {
+        "skill": "Large Language Models (LLMs)",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.794,
+        "category": "LLMs & GenAI",
+        "tier": "Advanced",
+        "estimated_hours": 40,
+        "prerequisites": [
+          "Natural Language Processing"
+        ]
+      },
+      {
+        "skill": "Python",
+        "prevalence_pct": 99.3,
+        "priority": "Core",
+        "importance_score": 0.788,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "Embeddings & Semantic Search",
+        "prevalence_pct": 98.3,
+        "priority": "Core",
+        "importance_score": 0.783,
+        "category": "LLMs & GenAI",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Python",
+          "Natural Language Processing"
+        ]
+      },
+      {
+        "skill": "FastAPI",
+        "prevalence_pct": 98.3,
+        "priority": "Core",
+        "importance_score": 0.784,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Python",
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "RAG (Retrieval-Augmented Generation)",
+        "prevalence_pct": 98.3,
+        "priority": "Core",
+        "importance_score": 0.783,
+        "category": "LLMs & GenAI",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "Large Language Models (LLMs)",
+          "Embeddings"
+        ]
+      },
+      {
+        "skill": "Vector Databases",
+        "prevalence_pct": 98.3,
+        "priority": "Core",
+        "importance_score": 0.783,
+        "category": "Databases",
+        "tier": "Advanced",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Embeddings",
+          "PostgreSQL"
+        ]
+      },
+      {
+        "skill": "LLM Evaluation & Guardrails",
+        "prevalence_pct": 44.9,
+        "priority": "High",
+        "importance_score": 0.377,
+        "category": "LLMs & GenAI",
+        "tier": "Advanced",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "RAG (Retrieval-Augmented Generation)"
+        ]
+      },
+      {
+        "skill": "AI Agents & Tool Calling",
+        "prevalence_pct": 43.9,
+        "priority": "High",
+        "importance_score": 0.37,
+        "category": "LLMs & GenAI",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "Large Language Models (LLMs)",
+          "RAG (Retrieval-Augmented Generation)"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "prevalence_pct": 42.5,
+        "priority": "High",
+        "importance_score": 0.362,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Docker",
+        "prevalence_pct": 41.7,
+        "priority": "High",
+        "importance_score": 0.359,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Prompt Engineering",
+        "prevalence_pct": 41.5,
+        "priority": "High",
+        "importance_score": 0.351,
+        "category": "LLMs & GenAI",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "Large Language Models (LLMs)"
+        ]
+      },
+      {
+        "skill": "LLM Fine-Tuning (LoRA/QLoRA)",
+        "prevalence_pct": 40.8,
+        "priority": "High",
+        "importance_score": 0.345,
+        "category": "LLMs & GenAI",
+        "tier": "Specialized",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "PyTorch",
+          "Hugging Face"
+        ]
+      },
+      {
+        "skill": "LangChain / LlamaIndex",
+        "prevalence_pct": 40.5,
+        "priority": "High",
+        "importance_score": 0.343,
+        "category": "LLMs & GenAI",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Python",
+          "Large Language Models (LLMs)"
+        ]
+      },
+      {
+        "skill": "TypeScript",
+        "prevalence_pct": 39.3,
+        "priority": "High",
+        "importance_score": 0.358,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "PyTorch",
+        "prevalence_pct": 39.1,
+        "priority": "High",
+        "importance_score": 0.35,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Python",
+          "Deep Learning"
+        ]
+      },
+      {
+        "skill": "PostgreSQL",
+        "prevalence_pct": 38.3,
+        "priority": "High",
+        "importance_score": 0.332,
+        "category": "Databases",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "prevalence_pct": 36.7,
+        "priority": "High",
+        "importance_score": 0.324,
+        "category": "DevOps & CI/CD",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Docker",
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Git",
+        "prevalence_pct": 35.9,
+        "priority": "High",
+        "importance_score": 0.321,
+        "category": "DevOps & CI/CD",
+        "tier": "Foundational",
+        "estimated_hours": 12,
+        "prerequisites": []
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 22.1,
+        "priority": "High",
+        "importance_score": 0.183,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "Backend Engineering": {
+    "role_family": "Backend Engineering",
+    "job_count": 491,
+    "median_salary_usd": 158000,
+    "p25_salary_usd": 130000,
+    "p75_salary_usd": 188000,
+    "avg_skills_required": 11.2,
+    "skills": [
+      {
+        "skill": "REST APIs",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.808,
+        "category": "Backend",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": []
+      },
+      {
+        "skill": "Docker",
+        "prevalence_pct": 99.6,
+        "priority": "Core",
+        "importance_score": 0.792,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Git",
+        "prevalence_pct": 99.6,
+        "priority": "Core",
+        "importance_score": 0.799,
+        "category": "DevOps & CI/CD",
+        "tier": "Foundational",
+        "estimated_hours": 12,
+        "prerequisites": []
+      },
+      {
+        "skill": "Linux",
+        "prevalence_pct": 99.6,
+        "priority": "Core",
+        "importance_score": 0.806,
+        "category": "Cloud & Infrastructure",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "PostgreSQL",
+        "prevalence_pct": 99.6,
+        "priority": "Core",
+        "importance_score": 0.791,
+        "category": "Databases",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "SQL",
+        "prevalence_pct": 99.6,
+        "priority": "Core",
+        "importance_score": 0.806,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 43.0,
+        "priority": "High",
+        "importance_score": 0.34,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      },
+      {
+        "skill": "Microservices",
+        "prevalence_pct": 31.2,
+        "priority": "High",
+        "importance_score": 0.273,
+        "category": "Backend",
+        "tier": "Advanced",
+        "estimated_hours": 40,
+        "prerequisites": [
+          "REST APIs",
+          "Docker"
+        ]
+      },
+      {
+        "skill": "FastAPI",
+        "prevalence_pct": 31.0,
+        "priority": "High",
+        "importance_score": 0.278,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Python",
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "Distributed Systems",
+        "prevalence_pct": 29.7,
+        "priority": "High",
+        "importance_score": 0.251,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 55,
+        "prerequisites": [
+          "System Design"
+        ]
+      },
+      {
+        "skill": "Java",
+        "prevalence_pct": 28.3,
+        "priority": "High",
+        "importance_score": 0.252,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 55,
+        "prerequisites": []
+      },
+      {
+        "skill": "Go",
+        "prevalence_pct": 27.9,
+        "priority": "High",
+        "importance_score": 0.256,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 40,
+        "prerequisites": []
+      },
+      {
+        "skill": "Pytest",
+        "prevalence_pct": 27.5,
+        "priority": "High",
+        "importance_score": 0.249,
+        "category": "Testing & QA",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "Python"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "prevalence_pct": 26.9,
+        "priority": "High",
+        "importance_score": 0.245,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Database Design & Indexing",
+        "prevalence_pct": 26.9,
+        "priority": "High",
+        "importance_score": 0.242,
+        "category": "Databases",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Spring Boot",
+        "prevalence_pct": 26.5,
+        "priority": "High",
+        "importance_score": 0.238,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Java",
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "prevalence_pct": 26.3,
+        "priority": "High",
+        "importance_score": 0.246,
+        "category": "DevOps & CI/CD",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Docker",
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Redis",
+        "prevalence_pct": 26.1,
+        "priority": "High",
+        "importance_score": 0.236,
+        "category": "Databases",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": []
+      },
+      {
+        "skill": "Apache Kafka",
+        "prevalence_pct": 26.1,
+        "priority": "High",
+        "importance_score": 0.237,
+        "category": "Data Engineering",
+        "tier": "Advanced",
+        "estimated_hours": 40,
+        "prerequisites": [
+          "Distributed Systems"
+        ]
+      },
+      {
+        "skill": "CI/CD",
+        "prevalence_pct": 25.7,
+        "priority": "High",
+        "importance_score": 0.241,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Git"
+        ]
+      },
+      {
+        "skill": "Python",
+        "prevalence_pct": 25.1,
+        "priority": "High",
+        "importance_score": 0.231,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "gRPC",
+        "prevalence_pct": 24.8,
+        "priority": "High",
+        "importance_score": 0.225,
+        "category": "Backend",
+        "tier": "Advanced",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "Authentication & OAuth2",
+        "prevalence_pct": 24.4,
+        "priority": "High",
+        "importance_score": 0.224,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "SQLAlchemy",
+        "prevalence_pct": 23.0,
+        "priority": "High",
+        "importance_score": 0.212,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Django",
+        "prevalence_pct": 21.0,
+        "priority": "Differentiator",
+        "importance_score": 0.195,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "Python",
+          "SQL"
+        ]
+      }
+    ]
+  },
+  "Cybersecurity": {
+    "role_family": "Cybersecurity",
+    "job_count": 284,
+    "median_salary_usd": 160000,
+    "p25_salary_usd": 133800,
+    "p75_salary_usd": 191200,
+    "avg_skills_required": 9.2,
+    "skills": [
+      {
+        "skill": "Linux",
+        "prevalence_pct": 99.3,
+        "priority": "Core",
+        "importance_score": 0.804,
+        "category": "Cloud & Infrastructure",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "Application Security (OWASP)",
+        "prevalence_pct": 98.6,
+        "priority": "Core",
+        "importance_score": 0.779,
+        "category": "Security",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "Cloud Security & IAM",
+        "prevalence_pct": 98.6,
+        "priority": "Core",
+        "importance_score": 0.792,
+        "category": "Security",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "AWS"
+        ]
+      },
+      {
+        "skill": "Networking & DNS",
+        "prevalence_pct": 98.6,
+        "priority": "Core",
+        "importance_score": 0.791,
+        "category": "Cloud & Infrastructure",
+        "tier": "Foundational",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "prevalence_pct": 50.0,
+        "priority": "Core",
+        "importance_score": 0.418,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Terraform",
+        "prevalence_pct": 46.5,
+        "priority": "Core",
+        "importance_score": 0.404,
+        "category": "Cloud & Infrastructure",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "AWS"
+        ]
+      },
+      {
+        "skill": "Python",
+        "prevalence_pct": 46.1,
+        "priority": "Core",
+        "importance_score": 0.389,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "Bash",
+        "prevalence_pct": 45.4,
+        "priority": "Core",
+        "importance_score": 0.39,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Docker",
+        "prevalence_pct": 45.1,
+        "priority": "Core",
+        "importance_score": 0.384,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Cryptography & TLS",
+        "prevalence_pct": 44.7,
+        "priority": "High",
+        "importance_score": 0.37,
+        "category": "Security",
+        "tier": "Advanced",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "Networking & DNS"
+        ]
+      },
+      {
+        "skill": "Penetration Testing",
+        "prevalence_pct": 44.4,
+        "priority": "High",
+        "importance_score": 0.367,
+        "category": "Security",
+        "tier": "Advanced",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Networking & DNS",
+          "Linux"
+        ]
+      },
+      {
+        "skill": "SIEM & Threat Detection",
+        "prevalence_pct": 44.0,
+        "priority": "High",
+        "importance_score": 0.365,
+        "category": "Security",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "Networking & DNS",
+          "Linux"
+        ]
+      },
+      {
+        "skill": "CI/CD",
+        "prevalence_pct": 44.0,
+        "priority": "High",
+        "importance_score": 0.378,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Git"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "prevalence_pct": 42.6,
+        "priority": "High",
+        "importance_score": 0.368,
+        "category": "DevOps & CI/CD",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Docker",
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Authentication & OAuth2",
+        "prevalence_pct": 41.5,
+        "priority": "High",
+        "importance_score": 0.353,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 17.6,
+        "priority": "Differentiator",
+        "importance_score": 0.149,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "Data Analytics": {
+    "role_family": "Data Analytics",
+    "job_count": 333,
+    "median_salary_usd": 100000,
+    "p25_salary_usd": 79000,
+    "p75_salary_usd": 123000,
+    "avg_skills_required": 9.3,
+    "skills": [
+      {
+        "skill": "Data Visualization",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.796,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Python",
+          "Pandas"
+        ]
+      },
+      {
+        "skill": "Excel / Spreadsheets",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.788,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": []
+      },
+      {
+        "skill": "SQL",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.809,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "Statistics & Probability",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.807,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "dbt",
+        "prevalence_pct": 55.0,
+        "priority": "Core",
+        "importance_score": 0.454,
+        "category": "Data Engineering",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "SQL",
+          "Data Warehousing"
+        ]
+      },
+      {
+        "skill": "Tableau",
+        "prevalence_pct": 53.5,
+        "priority": "Core",
+        "importance_score": 0.45,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Power BI",
+        "prevalence_pct": 50.5,
+        "priority": "Core",
+        "importance_score": 0.413,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Product Analytics & Metrics",
+        "prevalence_pct": 50.5,
+        "priority": "Core",
+        "importance_score": 0.412,
+        "category": "Architecture & Practices",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Pandas",
+        "prevalence_pct": 50.5,
+        "priority": "Core",
+        "importance_score": 0.433,
+        "category": "Data Engineering",
+        "tier": "Foundational",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Python"
+        ]
+      },
+      {
+        "skill": "PostgreSQL",
+        "prevalence_pct": 50.5,
+        "priority": "Core",
+        "importance_score": 0.422,
+        "category": "Databases",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "R",
+        "prevalence_pct": 50.2,
+        "priority": "Core",
+        "importance_score": 0.423,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": []
+      },
+      {
+        "skill": "Snowflake",
+        "prevalence_pct": 46.2,
+        "priority": "Core",
+        "importance_score": 0.396,
+        "category": "Data Engineering",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "SQL",
+          "Data Warehousing"
+        ]
+      },
+      {
+        "skill": "Python",
+        "prevalence_pct": 45.9,
+        "priority": "Core",
+        "importance_score": 0.388,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "A/B Testing & Experimentation",
+        "prevalence_pct": 45.0,
+        "priority": "Core",
+        "importance_score": 0.385,
+        "category": "Data Science & Analytics",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Statistics & Probability"
+        ]
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 24.3,
+        "priority": "High",
+        "importance_score": 0.2,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "Data Engineering": {
+    "role_family": "Data Engineering",
+    "job_count": 403,
+    "median_salary_usd": 156000,
+    "p25_salary_usd": 132000,
+    "p75_salary_usd": 189000,
+    "avg_skills_required": 10.3,
+    "skills": [
+      {
+        "skill": "Python",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.793,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "SQL",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.809,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "Data Warehousing",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.788,
+        "category": "Data Engineering",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "ETL / ELT Pipelines",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.788,
+        "category": "Data Engineering",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "Python",
+          "SQL"
+        ]
+      },
+      {
+        "skill": "PostgreSQL",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.792,
+        "category": "Databases",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Linux",
+        "prevalence_pct": 36.2,
+        "priority": "High",
+        "importance_score": 0.331,
+        "category": "Cloud & Infrastructure",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "Terraform",
+        "prevalence_pct": 35.0,
+        "priority": "High",
+        "importance_score": 0.318,
+        "category": "Cloud & Infrastructure",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "AWS"
+        ]
+      },
+      {
+        "skill": "Apache Kafka",
+        "prevalence_pct": 34.5,
+        "priority": "High",
+        "importance_score": 0.3,
+        "category": "Data Engineering",
+        "tier": "Advanced",
+        "estimated_hours": 40,
+        "prerequisites": [
+          "Distributed Systems"
+        ]
+      },
+      {
+        "skill": "dbt",
+        "prevalence_pct": 34.5,
+        "priority": "High",
+        "importance_score": 0.301,
+        "category": "Data Engineering",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "SQL",
+          "Data Warehousing"
+        ]
+      },
+      {
+        "skill": "Database Design & Indexing",
+        "prevalence_pct": 34.2,
+        "priority": "High",
+        "importance_score": 0.297,
+        "category": "Databases",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Google Cloud (GCP)",
+        "prevalence_pct": 33.7,
+        "priority": "High",
+        "importance_score": 0.3,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Snowflake",
+        "prevalence_pct": 33.0,
+        "priority": "High",
+        "importance_score": 0.297,
+        "category": "Data Engineering",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "SQL",
+          "Data Warehousing"
+        ]
+      },
+      {
+        "skill": "ClickHouse",
+        "prevalence_pct": 33.0,
+        "priority": "High",
+        "importance_score": 0.28,
+        "category": "Databases",
+        "tier": "Specialized",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "prevalence_pct": 32.8,
+        "priority": "High",
+        "importance_score": 0.289,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Apache Spark",
+        "prevalence_pct": 32.3,
+        "priority": "High",
+        "importance_score": 0.284,
+        "category": "Data Engineering",
+        "tier": "Advanced",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Python",
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Docker",
+        "prevalence_pct": 32.0,
+        "priority": "High",
+        "importance_score": 0.286,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Pandas",
+        "prevalence_pct": 31.8,
+        "priority": "High",
+        "importance_score": 0.293,
+        "category": "Data Engineering",
+        "tier": "Foundational",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Python"
+        ]
+      },
+      {
+        "skill": "CI/CD",
+        "prevalence_pct": 30.5,
+        "priority": "High",
+        "importance_score": 0.277,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Git"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "prevalence_pct": 30.0,
+        "priority": "High",
+        "importance_score": 0.274,
+        "category": "DevOps & CI/CD",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Docker",
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Apache Airflow",
+        "prevalence_pct": 27.8,
+        "priority": "High",
+        "importance_score": 0.241,
+        "category": "Data Engineering",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "Python",
+          "SQL"
+        ]
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 24.8,
+        "priority": "High",
+        "importance_score": 0.204,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "Data Science": {
+    "role_family": "Data Science",
+    "job_count": 379,
+    "median_salary_usd": 146000,
+    "p25_salary_usd": 118000,
+    "p75_salary_usd": 177000,
+    "avg_skills_required": 11.3,
+    "skills": [
+      {
+        "skill": "Machine Learning",
+        "prevalence_pct": 99.7,
+        "priority": "Core",
+        "importance_score": 0.808,
+        "category": "Machine Learning & AI",
+        "tier": "Intermediate",
+        "estimated_hours": 60,
+        "prerequisites": [
+          "Python",
+          "Statistics & Probability"
+        ]
+      },
+      {
+        "skill": "Pandas",
+        "prevalence_pct": 99.7,
+        "priority": "Core",
+        "importance_score": 0.803,
+        "category": "Data Engineering",
+        "tier": "Foundational",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Python"
+        ]
+      },
+      {
+        "skill": "Python",
+        "prevalence_pct": 99.7,
+        "priority": "Core",
+        "importance_score": 0.791,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "SQL",
+        "prevalence_pct": 99.5,
+        "priority": "Core",
+        "importance_score": 0.805,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "Scikit-learn",
+        "prevalence_pct": 99.5,
+        "priority": "Core",
+        "importance_score": 0.806,
+        "category": "Machine Learning & AI",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "Python",
+          "Pandas",
+          "NumPy"
+        ]
+      },
+      {
+        "skill": "Statistics & Probability",
+        "prevalence_pct": 99.5,
+        "priority": "Core",
+        "importance_score": 0.803,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "Tableau",
+        "prevalence_pct": 45.1,
+        "priority": "Core",
+        "importance_score": 0.388,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Clustering & Dimensionality Reduction",
+        "prevalence_pct": 41.4,
+        "priority": "High",
+        "importance_score": 0.354,
+        "category": "Data Science & Analytics",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Scikit-learn"
+        ]
+      },
+      {
+        "skill": "NumPy",
+        "prevalence_pct": 40.1,
+        "priority": "High",
+        "importance_score": 0.344,
+        "category": "Data Engineering",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Python"
+        ]
+      },
+      {
+        "skill": "Recommender Systems",
+        "prevalence_pct": 40.1,
+        "priority": "High",
+        "importance_score": 0.344,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 40,
+        "prerequisites": [
+          "Machine Learning"
+        ]
+      },
+      {
+        "skill": "Deep Learning",
+        "prevalence_pct": 39.6,
+        "priority": "High",
+        "importance_score": 0.347,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 60,
+        "prerequisites": [
+          "Machine Learning",
+          "Linear Algebra"
+        ]
+      },
+      {
+        "skill": "Snowflake",
+        "prevalence_pct": 38.5,
+        "priority": "High",
+        "importance_score": 0.338,
+        "category": "Data Engineering",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "SQL",
+          "Data Warehousing"
+        ]
+      },
+      {
+        "skill": "XGBoost / LightGBM",
+        "prevalence_pct": 38.5,
+        "priority": "High",
+        "importance_score": 0.338,
+        "category": "Machine Learning & AI",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Scikit-learn"
+        ]
+      },
+      {
+        "skill": "A/B Testing & Experimentation",
+        "prevalence_pct": 38.0,
+        "priority": "High",
+        "importance_score": 0.332,
+        "category": "Data Science & Analytics",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Statistics & Probability"
+        ]
+      },
+      {
+        "skill": "Feature Engineering",
+        "prevalence_pct": 38.0,
+        "priority": "High",
+        "importance_score": 0.334,
+        "category": "Machine Learning & AI",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Pandas",
+          "Machine Learning"
+        ]
+      },
+      {
+        "skill": "R",
+        "prevalence_pct": 37.7,
+        "priority": "High",
+        "importance_score": 0.33,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": []
+      },
+      {
+        "skill": "Time Series Forecasting",
+        "prevalence_pct": 36.9,
+        "priority": "High",
+        "importance_score": 0.32,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "Statistics & Probability",
+          "Pandas"
+        ]
+      },
+      {
+        "skill": "Data Visualization",
+        "prevalence_pct": 35.4,
+        "priority": "High",
+        "importance_score": 0.311,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Python",
+          "Pandas"
+        ]
+      },
+      {
+        "skill": "Explainable AI (SHAP/LIME)",
+        "prevalence_pct": 35.4,
+        "priority": "High",
+        "importance_score": 0.314,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Scikit-learn"
+        ]
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 21.1,
+        "priority": "Differentiator",
+        "importance_score": 0.176,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "DevOps & Cloud": {
+    "role_family": "DevOps & Cloud",
+    "job_count": 412,
+    "median_salary_usd": 175000,
+    "p25_salary_usd": 143000,
+    "p75_salary_usd": 212000,
+    "avg_skills_required": 11.3,
+    "skills": [
+      {
+        "skill": "CI/CD",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.798,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Git"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.799,
+        "category": "DevOps & CI/CD",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Docker",
+          "Linux"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.791,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Terraform",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.804,
+        "category": "Cloud & Infrastructure",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "AWS"
+        ]
+      },
+      {
+        "skill": "Docker",
+        "prevalence_pct": 99.5,
+        "priority": "Core",
+        "importance_score": 0.792,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Linux",
+        "prevalence_pct": 99.5,
+        "priority": "Core",
+        "importance_score": 0.805,
+        "category": "Cloud & Infrastructure",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "Prometheus",
+        "prevalence_pct": 42.2,
+        "priority": "High",
+        "importance_score": 0.36,
+        "category": "DevOps & CI/CD",
+        "tier": "Advanced",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Docker"
+        ]
+      },
+      {
+        "skill": "Grafana",
+        "prevalence_pct": 41.5,
+        "priority": "High",
+        "importance_score": 0.355,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Prometheus"
+        ]
+      },
+      {
+        "skill": "Azure",
+        "prevalence_pct": 40.8,
+        "priority": "High",
+        "importance_score": 0.35,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Ansible",
+        "prevalence_pct": 40.3,
+        "priority": "High",
+        "importance_score": 0.346,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Cloud Security & IAM",
+        "prevalence_pct": 40.0,
+        "priority": "High",
+        "importance_score": 0.353,
+        "category": "Security",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "AWS"
+        ]
+      },
+      {
+        "skill": "Git",
+        "prevalence_pct": 39.6,
+        "priority": "High",
+        "importance_score": 0.349,
+        "category": "DevOps & CI/CD",
+        "tier": "Foundational",
+        "estimated_hours": 12,
+        "prerequisites": []
+      },
+      {
+        "skill": "Google Cloud (GCP)",
+        "prevalence_pct": 38.1,
+        "priority": "High",
+        "importance_score": 0.333,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Networking & DNS",
+        "prevalence_pct": 37.9,
+        "priority": "High",
+        "importance_score": 0.336,
+        "category": "Cloud & Infrastructure",
+        "tier": "Foundational",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Python",
+        "prevalence_pct": 37.4,
+        "priority": "High",
+        "importance_score": 0.324,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "Site Reliability Engineering",
+        "prevalence_pct": 36.7,
+        "priority": "High",
+        "importance_score": 0.317,
+        "category": "DevOps & CI/CD",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "Kubernetes",
+          "Prometheus"
+        ]
+      },
+      {
+        "skill": "Bash",
+        "prevalence_pct": 35.4,
+        "priority": "High",
+        "importance_score": 0.315,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Nginx",
+        "prevalence_pct": 34.7,
+        "priority": "High",
+        "importance_score": 0.303,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 18,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Go",
+        "prevalence_pct": 32.3,
+        "priority": "High",
+        "importance_score": 0.289,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 40,
+        "prerequisites": []
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 25.0,
+        "priority": "High",
+        "importance_score": 0.205,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "Frontend Engineering": {
+    "role_family": "Frontend Engineering",
+    "job_count": 489,
+    "median_salary_usd": 131500,
+    "p25_salary_usd": 105200,
+    "p75_salary_usd": 157800,
+    "avg_skills_required": 11.3,
+    "skills": [
+      {
+        "skill": "JavaScript",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.804,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "React",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.811,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "JavaScript",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "skill": "TypeScript",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.812,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "CSS3",
+        "prevalence_pct": 99.6,
+        "priority": "Core",
+        "importance_score": 0.803,
+        "category": "Frontend",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "HTML5"
+        ]
+      },
+      {
+        "skill": "HTML5",
+        "prevalence_pct": 99.6,
+        "priority": "Core",
+        "importance_score": 0.803,
+        "category": "Frontend",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": []
+      },
+      {
+        "skill": "Git",
+        "prevalence_pct": 99.4,
+        "priority": "Core",
+        "importance_score": 0.797,
+        "category": "DevOps & CI/CD",
+        "tier": "Foundational",
+        "estimated_hours": 12,
+        "prerequisites": []
+      },
+      {
+        "skill": "Accessibility (a11y)",
+        "prevalence_pct": 38.0,
+        "priority": "High",
+        "importance_score": 0.331,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "skill": "Vue.js",
+        "prevalence_pct": 36.4,
+        "priority": "High",
+        "importance_score": 0.319,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "JavaScript",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "skill": "Next.js",
+        "prevalence_pct": 35.8,
+        "priority": "High",
+        "importance_score": 0.319,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "React",
+          "TypeScript"
+        ]
+      },
+      {
+        "skill": "Redux",
+        "prevalence_pct": 35.0,
+        "priority": "High",
+        "importance_score": 0.307,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "React"
+        ]
+      },
+      {
+        "skill": "GraphQL",
+        "prevalence_pct": 34.6,
+        "priority": "High",
+        "importance_score": 0.315,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "Tailwind CSS",
+        "prevalence_pct": 34.4,
+        "priority": "High",
+        "importance_score": 0.304,
+        "category": "Frontend",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "CSS3"
+        ]
+      },
+      {
+        "skill": "Playwright / Cypress",
+        "prevalence_pct": 33.7,
+        "priority": "High",
+        "importance_score": 0.304,
+        "category": "Testing & QA",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "D3.js",
+        "prevalence_pct": 33.5,
+        "priority": "High",
+        "importance_score": 0.296,
+        "category": "Frontend",
+        "tier": "Advanced",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "Figma",
+        "prevalence_pct": 33.1,
+        "priority": "High",
+        "importance_score": 0.292,
+        "category": "Frontend",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": []
+      },
+      {
+        "skill": "WebSockets",
+        "prevalence_pct": 32.9,
+        "priority": "High",
+        "importance_score": 0.292,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 18,
+        "prerequisites": [
+          "JavaScript",
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "Jest / Vitest",
+        "prevalence_pct": 32.5,
+        "priority": "High",
+        "importance_score": 0.294,
+        "category": "Testing & QA",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "Angular",
+        "prevalence_pct": 32.3,
+        "priority": "High",
+        "importance_score": 0.286,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "TypeScript",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "skill": "Webpack",
+        "prevalence_pct": 31.9,
+        "priority": "High",
+        "importance_score": 0.284,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "Svelte",
+        "prevalence_pct": 28.8,
+        "priority": "High",
+        "importance_score": 0.26,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "JavaScript",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "skill": "REST APIs",
+        "prevalence_pct": 27.8,
+        "priority": "High",
+        "importance_score": 0.269,
+        "category": "Backend",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": []
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 21.3,
+        "priority": "Differentiator",
+        "importance_score": 0.177,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "Full-Stack Engineering": {
+    "role_family": "Full-Stack Engineering",
+    "job_count": 475,
+    "median_salary_usd": 144000,
+    "p25_salary_usd": 118000,
+    "p75_salary_usd": 179500,
+    "avg_skills_required": 12.1,
+    "skills": [
+      {
+        "skill": "PostgreSQL",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.794,
+        "category": "Databases",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "React",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.812,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "JavaScript",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "skill": "Git",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.8,
+        "category": "DevOps & CI/CD",
+        "tier": "Foundational",
+        "estimated_hours": 12,
+        "prerequisites": []
+      },
+      {
+        "skill": "Next.js",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.799,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "React",
+          "TypeScript"
+        ]
+      },
+      {
+        "skill": "Node.js",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.79,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "REST APIs",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.808,
+        "category": "Backend",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": []
+      },
+      {
+        "skill": "TypeScript",
+        "prevalence_pct": 99.8,
+        "priority": "Core",
+        "importance_score": 0.812,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 45.1,
+        "priority": "Core",
+        "importance_score": 0.355,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      },
+      {
+        "skill": "FastAPI",
+        "prevalence_pct": 35.6,
+        "priority": "High",
+        "importance_score": 0.313,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Python",
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "CI/CD",
+        "prevalence_pct": 33.1,
+        "priority": "High",
+        "importance_score": 0.296,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Git"
+        ]
+      },
+      {
+        "skill": "HTML5",
+        "prevalence_pct": 32.2,
+        "priority": "High",
+        "importance_score": 0.298,
+        "category": "Frontend",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": []
+      },
+      {
+        "skill": "Tailwind CSS",
+        "prevalence_pct": 32.0,
+        "priority": "High",
+        "importance_score": 0.286,
+        "category": "Frontend",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "CSS3"
+        ]
+      },
+      {
+        "skill": "Redis",
+        "prevalence_pct": 31.4,
+        "priority": "High",
+        "importance_score": 0.275,
+        "category": "Databases",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": []
+      },
+      {
+        "skill": "AWS",
+        "prevalence_pct": 31.4,
+        "priority": "High",
+        "importance_score": 0.278,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Docker",
+        "prevalence_pct": 30.9,
+        "priority": "High",
+        "importance_score": 0.278,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Python",
+        "prevalence_pct": 30.9,
+        "priority": "High",
+        "importance_score": 0.276,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "Supabase",
+        "prevalence_pct": 30.9,
+        "priority": "High",
+        "importance_score": 0.266,
+        "category": "Databases",
+        "tier": "Intermediate",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "PostgreSQL"
+        ]
+      },
+      {
+        "skill": "CSS3",
+        "prevalence_pct": 30.3,
+        "priority": "High",
+        "importance_score": 0.284,
+        "category": "Frontend",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "HTML5"
+        ]
+      },
+      {
+        "skill": "GraphQL",
+        "prevalence_pct": 30.3,
+        "priority": "High",
+        "importance_score": 0.283,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "Vercel",
+        "prevalence_pct": 30.3,
+        "priority": "High",
+        "importance_score": 0.262,
+        "category": "Cloud & Infrastructure",
+        "tier": "Foundational",
+        "estimated_hours": 10,
+        "prerequisites": [
+          "Git"
+        ]
+      },
+      {
+        "skill": "Playwright / Cypress",
+        "prevalence_pct": 29.5,
+        "priority": "High",
+        "importance_score": 0.272,
+        "category": "Testing & QA",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "Jest / Vitest",
+        "prevalence_pct": 27.8,
+        "priority": "High",
+        "importance_score": 0.259,
+        "category": "Testing & QA",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "Authentication & OAuth2",
+        "prevalence_pct": 25.1,
+        "priority": "High",
+        "importance_score": 0.229,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "REST APIs"
+        ]
+      }
+    ]
+  },
+  "Machine Learning Engineering": {
+    "role_family": "Machine Learning Engineering",
+    "job_count": 372,
+    "median_salary_usd": 185000,
+    "p25_salary_usd": 151800,
+    "p75_salary_usd": 217200,
+    "avg_skills_required": 11.4,
+    "skills": [
+      {
+        "skill": "Docker",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.796,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Machine Learning",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.81,
+        "category": "Machine Learning & AI",
+        "tier": "Intermediate",
+        "estimated_hours": 60,
+        "prerequisites": [
+          "Python",
+          "Statistics & Probability"
+        ]
+      },
+      {
+        "skill": "PyTorch",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.806,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Python",
+          "Deep Learning"
+        ]
+      },
+      {
+        "skill": "Python",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.793,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "SQL",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.809,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "Scikit-learn",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.81,
+        "category": "Machine Learning & AI",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "Python",
+          "Pandas",
+          "NumPy"
+        ]
+      },
+      {
+        "skill": "ONNX & Model Optimization",
+        "prevalence_pct": 39.0,
+        "priority": "High",
+        "importance_score": 0.331,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "PyTorch"
+        ]
+      },
+      {
+        "skill": "Deep Learning",
+        "prevalence_pct": 38.2,
+        "priority": "High",
+        "importance_score": 0.336,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 60,
+        "prerequisites": [
+          "Machine Learning",
+          "Linear Algebra"
+        ]
+      },
+      {
+        "skill": "FastAPI",
+        "prevalence_pct": 37.9,
+        "priority": "High",
+        "importance_score": 0.331,
+        "category": "Backend",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Python",
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "Explainable AI (SHAP/LIME)",
+        "prevalence_pct": 37.4,
+        "priority": "High",
+        "importance_score": 0.329,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Scikit-learn"
+        ]
+      },
+      {
+        "skill": "Git",
+        "prevalence_pct": 35.5,
+        "priority": "High",
+        "importance_score": 0.318,
+        "category": "DevOps & CI/CD",
+        "tier": "Foundational",
+        "estimated_hours": 12,
+        "prerequisites": []
+      },
+      {
+        "skill": "MLOps",
+        "prevalence_pct": 34.9,
+        "priority": "High",
+        "importance_score": 0.299,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Machine Learning",
+          "Docker",
+          "CI/CD"
+        ]
+      },
+      {
+        "skill": "Apache Spark",
+        "prevalence_pct": 34.7,
+        "priority": "High",
+        "importance_score": 0.302,
+        "category": "Data Engineering",
+        "tier": "Advanced",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Python",
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Hugging Face",
+        "prevalence_pct": 34.1,
+        "priority": "High",
+        "importance_score": 0.294,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "PyTorch",
+          "Natural Language Processing"
+        ]
+      },
+      {
+        "skill": "XGBoost / LightGBM",
+        "prevalence_pct": 33.1,
+        "priority": "High",
+        "importance_score": 0.297,
+        "category": "Machine Learning & AI",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Scikit-learn"
+        ]
+      },
+      {
+        "skill": "Linux",
+        "prevalence_pct": 32.5,
+        "priority": "High",
+        "importance_score": 0.303,
+        "category": "Cloud & Infrastructure",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "TensorFlow",
+        "prevalence_pct": 32.3,
+        "priority": "High",
+        "importance_score": 0.28,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Python",
+          "Deep Learning"
+        ]
+      },
+      {
+        "skill": "Feature Engineering",
+        "prevalence_pct": 32.3,
+        "priority": "High",
+        "importance_score": 0.291,
+        "category": "Machine Learning & AI",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Pandas",
+          "Machine Learning"
+        ]
+      },
+      {
+        "skill": "Kubernetes",
+        "prevalence_pct": 30.6,
+        "priority": "High",
+        "importance_score": 0.278,
+        "category": "DevOps & CI/CD",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Docker",
+          "Linux"
+        ]
+      },
+      {
+        "skill": "AWS",
+        "prevalence_pct": 30.6,
+        "priority": "High",
+        "importance_score": 0.273,
+        "category": "Cloud & Infrastructure",
+        "tier": "Intermediate",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "Natural Language Processing",
+        "prevalence_pct": 29.3,
+        "priority": "High",
+        "importance_score": 0.257,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Python",
+          "Machine Learning"
+        ]
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 25.3,
+        "priority": "High",
+        "importance_score": 0.207,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "Mobile Engineering": {
+    "role_family": "Mobile Engineering",
+    "job_count": 249,
+    "median_salary_usd": 133000,
+    "p25_salary_usd": 107000,
+    "p75_salary_usd": 158000,
+    "avg_skills_required": 8.3,
+    "skills": [
+      {
+        "skill": "Git",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.802,
+        "category": "DevOps & CI/CD",
+        "tier": "Foundational",
+        "estimated_hours": 12,
+        "prerequisites": []
+      },
+      {
+        "skill": "REST APIs",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.81,
+        "category": "Backend",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": []
+      },
+      {
+        "skill": "TypeScript",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.813,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "Flutter",
+        "prevalence_pct": 53.8,
+        "priority": "Core",
+        "importance_score": 0.444,
+        "category": "Mobile",
+        "tier": "Intermediate",
+        "estimated_hours": 40,
+        "prerequisites": [
+          "Dart"
+        ]
+      },
+      {
+        "skill": "GraphQL",
+        "prevalence_pct": 48.2,
+        "priority": "Core",
+        "importance_score": 0.417,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "Firebase",
+        "prevalence_pct": 47.8,
+        "priority": "Core",
+        "importance_score": 0.398,
+        "category": "Databases",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": []
+      },
+      {
+        "skill": "CI/CD",
+        "prevalence_pct": 46.6,
+        "priority": "Core",
+        "importance_score": 0.398,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Git"
+        ]
+      },
+      {
+        "skill": "React",
+        "prevalence_pct": 46.6,
+        "priority": "Core",
+        "importance_score": 0.412,
+        "category": "Frontend",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "JavaScript",
+          "HTML5",
+          "CSS3"
+        ]
+      },
+      {
+        "skill": "React Native",
+        "prevalence_pct": 46.6,
+        "priority": "Core",
+        "importance_score": 0.388,
+        "category": "Mobile",
+        "tier": "Intermediate",
+        "estimated_hours": 40,
+        "prerequisites": [
+          "React",
+          "TypeScript"
+        ]
+      },
+      {
+        "skill": "Swift",
+        "prevalence_pct": 46.2,
+        "priority": "Core",
+        "importance_score": 0.384,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "Kotlin",
+        "prevalence_pct": 45.0,
+        "priority": "High",
+        "importance_score": 0.376,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": [
+          "Java"
+        ]
+      },
+      {
+        "skill": "Dart",
+        "prevalence_pct": 44.2,
+        "priority": "High",
+        "importance_score": 0.37,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": []
+      },
+      {
+        "skill": "iOS Development",
+        "prevalence_pct": 43.0,
+        "priority": "High",
+        "importance_score": 0.361,
+        "category": "Mobile",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Swift"
+        ]
+      },
+      {
+        "skill": "Android Development",
+        "prevalence_pct": 37.8,
+        "priority": "High",
+        "importance_score": 0.32,
+        "category": "Mobile",
+        "tier": "Intermediate",
+        "estimated_hours": 45,
+        "prerequisites": [
+          "Kotlin"
+        ]
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 23.3,
+        "priority": "High",
+        "importance_score": 0.192,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "QA & Test Automation": {
+    "role_family": "QA & Test Automation",
+    "job_count": 212,
+    "median_salary_usd": 116000,
+    "p25_salary_usd": 93800,
+    "p75_salary_usd": 140000,
+    "avg_skills_required": 9.3,
+    "skills": [
+      {
+        "skill": "CI/CD",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.798,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Git"
+        ]
+      },
+      {
+        "skill": "Git",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.802,
+        "category": "DevOps & CI/CD",
+        "tier": "Foundational",
+        "estimated_hours": 12,
+        "prerequisites": []
+      },
+      {
+        "skill": "Playwright / Cypress",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.801,
+        "category": "Testing & QA",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "TDD & Automated QA",
+        "prevalence_pct": 100.0,
+        "priority": "Core",
+        "importance_score": 0.782,
+        "category": "Testing & QA",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Git"
+        ]
+      },
+      {
+        "skill": "Load & Performance Testing",
+        "prevalence_pct": 59.9,
+        "priority": "Core",
+        "importance_score": 0.478,
+        "category": "Testing & QA",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "REST APIs"
+        ]
+      },
+      {
+        "skill": "Agile & Scrum",
+        "prevalence_pct": 55.7,
+        "priority": "Core",
+        "importance_score": 0.447,
+        "category": "Architecture & Practices",
+        "tier": "Foundational",
+        "estimated_hours": 10,
+        "prerequisites": []
+      },
+      {
+        "skill": "SQL",
+        "prevalence_pct": 55.2,
+        "priority": "Core",
+        "importance_score": 0.473,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 30,
+        "prerequisites": []
+      },
+      {
+        "skill": "TypeScript",
+        "prevalence_pct": 54.7,
+        "priority": "Core",
+        "importance_score": 0.474,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "Docker",
+        "prevalence_pct": 54.2,
+        "priority": "Core",
+        "importance_score": 0.452,
+        "category": "DevOps & CI/CD",
+        "tier": "Intermediate",
+        "estimated_hours": 25,
+        "prerequisites": [
+          "Linux"
+        ]
+      },
+      {
+        "skill": "REST APIs",
+        "prevalence_pct": 54.2,
+        "priority": "Core",
+        "importance_score": 0.467,
+        "category": "Backend",
+        "tier": "Foundational",
+        "estimated_hours": 20,
+        "prerequisites": []
+      },
+      {
+        "skill": "Python",
+        "prevalence_pct": 53.8,
+        "priority": "Core",
+        "importance_score": 0.447,
+        "category": "Programming Languages",
+        "tier": "Foundational",
+        "estimated_hours": 45,
+        "prerequisites": []
+      },
+      {
+        "skill": "Jest / Vitest",
+        "prevalence_pct": 53.3,
+        "priority": "Core",
+        "importance_score": 0.45,
+        "category": "Testing & QA",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "JavaScript"
+        ]
+      },
+      {
+        "skill": "Pytest",
+        "prevalence_pct": 48.1,
+        "priority": "Core",
+        "importance_score": 0.404,
+        "category": "Testing & QA",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": [
+          "Python"
+        ]
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 34.0,
+        "priority": "High",
+        "importance_score": 0.272,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      }
+    ]
+  },
+  "Software Engineering": {
+    "role_family": "Software Engineering",
+    "job_count": 31,
+    "median_salary_usd": 48500,
+    "p25_salary_usd": 35000,
+    "p75_salary_usd": 105500,
+    "avg_skills_required": 2.5,
+    "skills": [
+      {
+        "skill": "R",
+        "prevalence_pct": 29.0,
+        "priority": "High",
+        "importance_score": 0.265,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 35,
+        "prerequisites": []
+      },
+      {
+        "skill": "Go",
+        "prevalence_pct": 16.1,
+        "priority": "Differentiator",
+        "importance_score": 0.168,
+        "category": "Programming Languages",
+        "tier": "Intermediate",
+        "estimated_hours": 40,
+        "prerequisites": []
+      },
+      {
+        "skill": "Excel / Spreadsheets",
+        "prevalence_pct": 12.9,
+        "priority": "Differentiator",
+        "importance_score": 0.135,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 15,
+        "prerequisites": []
+      },
+      {
+        "skill": "Product Analytics & Metrics",
+        "prevalence_pct": 12.9,
+        "priority": "Differentiator",
+        "importance_score": 0.131,
+        "category": "Architecture & Practices",
+        "tier": "Intermediate",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Design Patterns & Clean Code",
+        "prevalence_pct": 9.7,
+        "priority": "Differentiator",
+        "importance_score": 0.073,
+        "category": "Architecture & Practices",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "Data Structures & Algorithms"
+        ]
+      },
+      {
+        "skill": "Computer Vision",
+        "prevalence_pct": 9.7,
+        "priority": "Differentiator",
+        "importance_score": 0.073,
+        "category": "Machine Learning & AI",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Deep Learning",
+          "PyTorch"
+        ]
+      },
+      {
+        "skill": "Prometheus",
+        "prevalence_pct": 9.7,
+        "priority": "Differentiator",
+        "importance_score": 0.116,
+        "category": "DevOps & CI/CD",
+        "tier": "Advanced",
+        "estimated_hours": 20,
+        "prerequisites": [
+          "Docker"
+        ]
+      },
+      {
+        "skill": "ETL / ELT Pipelines",
+        "prevalence_pct": 9.7,
+        "priority": "Differentiator",
+        "importance_score": 0.113,
+        "category": "Data Engineering",
+        "tier": "Intermediate",
+        "estimated_hours": 30,
+        "prerequisites": [
+          "Python",
+          "SQL"
+        ]
+      },
+      {
+        "skill": "Distributed Systems",
+        "prevalence_pct": 9.7,
+        "priority": "Differentiator",
+        "importance_score": 0.101,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 55,
+        "prerequisites": [
+          "System Design"
+        ]
+      },
+      {
+        "skill": "System Design",
+        "prevalence_pct": 9.7,
+        "priority": "Differentiator",
+        "importance_score": 0.09,
+        "category": "Architecture & Practices",
+        "tier": "Advanced",
+        "estimated_hours": 50,
+        "prerequisites": [
+          "Databases",
+          "Networking & DNS"
+        ]
+      },
+      {
+        "skill": "Linear Algebra & Calculus",
+        "prevalence_pct": 9.7,
+        "priority": "Differentiator",
+        "importance_score": 0.073,
+        "category": "Data Science & Analytics",
+        "tier": "Foundational",
+        "estimated_hours": 40,
+        "prerequisites": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "generated_at": "2026-11-30T18:49:53.472682+00:00",
+  "total_jobs": 4542,
+  "jobs_with_salary": 4495,
+  "avg_skills_per_job": 10.68,
+  "date_range": {
+    "min": "2024-12-11T21:49:52.724921+00:00",
+    "max": "2026-11-30T17:49:52.724921+00:00"
+  },
+  "sources": {
+    "historical_tech_seed": 4488,
+    "arbeitnow_live": 39,
+    "remotive_live": 15
+  },
+  "role_families": {
+    "Backend Engineering": 491,
+    "Frontend Engineering": 489,
+    "Full-Stack Engineering": 475,
+    "AI / LLM Engineering": 412,
+    "DevOps & Cloud": 412,
+    "Data Engineering": 403,
+    "Data Science": 379,
+    "Machine Learning Engineering": 372,
+    "Data Analytics": 333,
+    "Cybersecurity": 284,
+    "Mobile Engineering": 249,
+    "QA & Test Automation": 212,
+    "Software Engineering": 31
+  },
+  "top_20_skills": {
+    "Python": 2386,
+    "Git": 2355,
+    "SQL": 2093,
+    "Docker": 1963,
+    "PostgreSQL": 1694,
+    "TypeScript": 1494,
+    "REST APIs": 1466,
+    "Linux": 1449,
+    "CI/CD": 1274,
+    "System Design": 1261,
+    "AWS": 1256,
+    "React": 1083,
+    "Kubernetes": 1050,
+    "FastAPI": 867,
+    "Machine Learning": 758,
+    "Scikit-learn": 749,
+    "Statistics & Probability": 711,
+    "Terraform": 685,
+    "Pandas": 674,
+    "Next.js": 651
+  }
+}

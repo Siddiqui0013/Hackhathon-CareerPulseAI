@@ -1,0 +1,2549 @@
+{
+  "version": "1.0.0",
+  "domain": "Tech, Computer Science & Data",
+  "source_alignment": "ESCO + O*NET Tech Occupations",
+  "total_skills": 175,
+  "skills": [
+    {
+      "canonical_name": "Python",
+      "category": "Programming Languages",
+      "tier": "Foundational",
+      "aliases": [
+        "py",
+        "python3",
+        "python 3"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "TypeScript",
+      "category": "Programming Languages",
+      "tier": "Intermediate",
+      "aliases": [
+        "ts",
+        "type script"
+      ],
+      "prerequisites": [
+        "JavaScript"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "JavaScript",
+      "category": "Programming Languages",
+      "tier": "Foundational",
+      "aliases": [
+        "js",
+        "ecmascript",
+        "es6",
+        "es6+"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "SQL",
+      "category": "Programming Languages",
+      "tier": "Foundational",
+      "aliases": [
+        "structured query language",
+        "t-sql",
+        "pl/sql"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Java",
+      "category": "Programming Languages",
+      "tier": "Foundational",
+      "aliases": [
+        "jdk",
+        "jvm",
+        "java 17",
+        "java 21"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 55
+    },
+    {
+      "canonical_name": "C++",
+      "category": "Programming Languages",
+      "tier": "Intermediate",
+      "aliases": [
+        "cpp",
+        "c++17",
+        "c++20"
+      ],
+      "prerequisites": [
+        "C"
+      ],
+      "estimated_hours": 65
+    },
+    {
+      "canonical_name": "C",
+      "category": "Programming Languages",
+      "tier": "Foundational",
+      "aliases": [
+        "c language",
+        "ansi c"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 50
+    },
+    {
+      "canonical_name": "C#",
+      "category": "Programming Languages",
+      "tier": "Intermediate",
+      "aliases": [
+        "csharp",
+        "c-sharp",
+        "dotnet c#"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 50
+    },
+    {
+      "canonical_name": "Go",
+      "category": "Programming Languages",
+      "tier": "Intermediate",
+      "aliases": [
+        "golang",
+        "go lang"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "Rust",
+      "category": "Programming Languages",
+      "tier": "Advanced",
+      "aliases": [
+        "rustlang",
+        "rust lang"
+      ],
+      "prerequisites": [
+        "C++"
+      ],
+      "estimated_hours": 70
+    },
+    {
+      "canonical_name": "R",
+      "category": "Programming Languages",
+      "tier": "Intermediate",
+      "aliases": [
+        "r language",
+        "rstats",
+        "r studio",
+        "rstudio"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Scala",
+      "category": "Programming Languages",
+      "tier": "Advanced",
+      "aliases": [
+        "scala lang"
+      ],
+      "prerequisites": [
+        "Java"
+      ],
+      "estimated_hours": 50
+    },
+    {
+      "canonical_name": "Kotlin",
+      "category": "Programming Languages",
+      "tier": "Intermediate",
+      "aliases": [
+        "kotlin lang"
+      ],
+      "prerequisites": [
+        "Java"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Swift",
+      "category": "Programming Languages",
+      "tier": "Intermediate",
+      "aliases": [
+        "swift lang",
+        "swiftui"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "PHP",
+      "category": "Programming Languages",
+      "tier": "Foundational",
+      "aliases": [
+        "php8",
+        "php 8"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Ruby",
+      "category": "Programming Languages",
+      "tier": "Intermediate",
+      "aliases": [
+        "ruby lang"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Bash",
+      "category": "Programming Languages",
+      "tier": "Foundational",
+      "aliases": [
+        "shell",
+        "shell scripting",
+        "sh",
+        "zsh"
+      ],
+      "prerequisites": [
+        "Linux"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Dart",
+      "category": "Programming Languages",
+      "tier": "Intermediate",
+      "aliases": [
+        "dart lang"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Julia",
+      "category": "Programming Languages",
+      "tier": "Specialized",
+      "aliases": [
+        "julia lang"
+      ],
+      "prerequisites": [
+        "Python"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "HTML5",
+      "category": "Frontend",
+      "tier": "Foundational",
+      "aliases": [
+        "html",
+        "semantic html"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "CSS3",
+      "category": "Frontend",
+      "tier": "Foundational",
+      "aliases": [
+        "css",
+        "flexbox",
+        "css grid"
+      ],
+      "prerequisites": [
+        "HTML5"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "React",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "reactjs",
+        "react.js",
+        "react 18",
+        "react 19"
+      ],
+      "prerequisites": [
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Next.js",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "nextjs",
+        "next js",
+        "next.js app router"
+      ],
+      "prerequisites": [
+        "React",
+        "TypeScript"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Vue.js",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "vue",
+        "vuejs",
+        "vue 3",
+        "nuxt",
+        "nuxt.js"
+      ],
+      "prerequisites": [
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Angular",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "angularjs",
+        "angular 17",
+        "angular 18"
+      ],
+      "prerequisites": [
+        "TypeScript",
+        "HTML5",
+        "CSS3"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Svelte",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "sveltekit",
+        "svelte.js"
+      ],
+      "prerequisites": [
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Tailwind CSS",
+      "category": "Frontend",
+      "tier": "Foundational",
+      "aliases": [
+        "tailwindcss",
+        "tailwind"
+      ],
+      "prerequisites": [
+        "CSS3"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "Redux",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "redux toolkit",
+        "rtk",
+        "zustand"
+      ],
+      "prerequisites": [
+        "React"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "GraphQL",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "apollo graphql",
+        "gql",
+        "relay"
+      ],
+      "prerequisites": [
+        "REST APIs"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Webpack",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "vite",
+        "esbuild",
+        "turbopack",
+        "bundlers"
+      ],
+      "prerequisites": [
+        "JavaScript"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "WebSockets",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "socket.io",
+        "ws",
+        "real-time web"
+      ],
+      "prerequisites": [
+        "JavaScript",
+        "REST APIs"
+      ],
+      "estimated_hours": 18
+    },
+    {
+      "canonical_name": "Accessibility (a11y)",
+      "category": "Frontend",
+      "tier": "Intermediate",
+      "aliases": [
+        "wcag",
+        "a11y",
+        "aria"
+      ],
+      "prerequisites": [
+        "HTML5",
+        "CSS3"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "D3.js",
+      "category": "Frontend",
+      "tier": "Advanced",
+      "aliases": [
+        "d3",
+        "echarts",
+        "data visualization js",
+        "recharts"
+      ],
+      "prerequisites": [
+        "JavaScript"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Three.js",
+      "category": "Frontend",
+      "tier": "Specialized",
+      "aliases": [
+        "webgl",
+        "threejs"
+      ],
+      "prerequisites": [
+        "JavaScript"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "Figma",
+      "category": "Frontend",
+      "tier": "Foundational",
+      "aliases": [
+        "ui design",
+        "ux design",
+        "design systems"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "FastAPI",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "fast api"
+      ],
+      "prerequisites": [
+        "Python",
+        "REST APIs"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Django",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "django rest framework",
+        "drf"
+      ],
+      "prerequisites": [
+        "Python",
+        "SQL"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Flask",
+      "category": "Backend",
+      "tier": "Foundational",
+      "aliases": [
+        "flask api"
+      ],
+      "prerequisites": [
+        "Python"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Node.js",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "nodejs",
+        "node js",
+        "node"
+      ],
+      "prerequisites": [
+        "JavaScript"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Express.js",
+      "category": "Backend",
+      "tier": "Foundational",
+      "aliases": [
+        "expressjs",
+        "express"
+      ],
+      "prerequisites": [
+        "Node.js"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "NestJS",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "nest.js",
+        "nest js"
+      ],
+      "prerequisites": [
+        "Node.js",
+        "TypeScript"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Spring Boot",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "spring",
+        "spring framework",
+        "spring cloud"
+      ],
+      "prerequisites": [
+        "Java",
+        "SQL"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "ASP.NET Core",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        ".net",
+        ".net core",
+        "dotnet",
+        "asp.net"
+      ],
+      "prerequisites": [
+        "C#",
+        "SQL"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Ruby on Rails",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "rails",
+        "ror"
+      ],
+      "prerequisites": [
+        "Ruby",
+        "SQL"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "Laravel",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "laravel php"
+      ],
+      "prerequisites": [
+        "PHP",
+        "SQL"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "REST APIs",
+      "category": "Backend",
+      "tier": "Foundational",
+      "aliases": [
+        "restful",
+        "rest",
+        "openapi",
+        "swagger"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "gRPC",
+      "category": "Backend",
+      "tier": "Advanced",
+      "aliases": [
+        "protobuf",
+        "protocol buffers"
+      ],
+      "prerequisites": [
+        "REST APIs"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Microservices",
+      "category": "Backend",
+      "tier": "Advanced",
+      "aliases": [
+        "microservice architecture",
+        "distributed services"
+      ],
+      "prerequisites": [
+        "REST APIs",
+        "Docker"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "Celery",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "task queues",
+        "dramatiq",
+        "bullmq"
+      ],
+      "prerequisites": [
+        "Python",
+        "Redis"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Authentication & OAuth2",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "oauth",
+        "oauth2",
+        "jwt",
+        "oidc",
+        "sso",
+        "rbac"
+      ],
+      "prerequisites": [
+        "REST APIs"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "SQLAlchemy",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "prisma",
+        "typeorm",
+        "orm",
+        "hibernate"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Gin / Fiber",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "gin",
+        "echo go",
+        "fiber go"
+      ],
+      "prerequisites": [
+        "Go",
+        "REST APIs"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "PostgreSQL",
+      "category": "Databases",
+      "tier": "Foundational",
+      "aliases": [
+        "postgres",
+        "psql",
+        "pg"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "MySQL",
+      "category": "Databases",
+      "tier": "Foundational",
+      "aliases": [
+        "mariadb",
+        "mysql8"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "MongoDB",
+      "category": "Databases",
+      "tier": "Intermediate",
+      "aliases": [
+        "mongo",
+        "nosql document",
+        "mongoose"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Redis",
+      "category": "Databases",
+      "tier": "Intermediate",
+      "aliases": [
+        "redis cache",
+        "in-memory cache",
+        "valkey"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Elasticsearch",
+      "category": "Databases",
+      "tier": "Advanced",
+      "aliases": [
+        "opensearch",
+        "elastic",
+        "elk",
+        "kibana"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Cassandra",
+      "category": "Databases",
+      "tier": "Advanced",
+      "aliases": [
+        "apache cassandra",
+        "scylladb"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "DynamoDB",
+      "category": "Databases",
+      "tier": "Intermediate",
+      "aliases": [
+        "aws dynamodb"
+      ],
+      "prerequisites": [
+        "AWS"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "SQLite",
+      "category": "Databases",
+      "tier": "Foundational",
+      "aliases": [
+        "sqlite3"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 10
+    },
+    {
+      "canonical_name": "Supabase",
+      "category": "Databases",
+      "tier": "Intermediate",
+      "aliases": [
+        "supabase db",
+        "supabase auth"
+      ],
+      "prerequisites": [
+        "PostgreSQL"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "Firebase",
+      "category": "Databases",
+      "tier": "Foundational",
+      "aliases": [
+        "firestore",
+        "google firebase"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Neo4j",
+      "category": "Databases",
+      "tier": "Specialized",
+      "aliases": [
+        "graph database",
+        "cypher"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Vector Databases",
+      "category": "Databases",
+      "tier": "Advanced",
+      "aliases": [
+        "pgvector",
+        "pinecone",
+        "qdrant",
+        "milvus",
+        "weaviate",
+        "chromadb",
+        "faiss"
+      ],
+      "prerequisites": [
+        "Embeddings",
+        "PostgreSQL"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "ClickHouse",
+      "category": "Databases",
+      "tier": "Specialized",
+      "aliases": [
+        "olap",
+        "columnar db"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Database Design & Indexing",
+      "category": "Databases",
+      "tier": "Intermediate",
+      "aliases": [
+        "query optimization",
+        "data modeling",
+        "normalization",
+        "acid"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "AWS",
+      "category": "Cloud & Infrastructure",
+      "tier": "Intermediate",
+      "aliases": [
+        "amazon web services",
+        "ec2",
+        "s3",
+        "rds",
+        "ecs",
+        "eks"
+      ],
+      "prerequisites": [
+        "Linux"
+      ],
+      "estimated_hours": 50
+    },
+    {
+      "canonical_name": "Azure",
+      "category": "Cloud & Infrastructure",
+      "tier": "Intermediate",
+      "aliases": [
+        "microsoft azure",
+        "aks",
+        "azure functions"
+      ],
+      "prerequisites": [
+        "Linux"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Google Cloud (GCP)",
+      "category": "Cloud & Infrastructure",
+      "tier": "Intermediate",
+      "aliases": [
+        "gcp",
+        "google cloud platform",
+        "bigquery",
+        "cloud run",
+        "gke"
+      ],
+      "prerequisites": [
+        "Linux"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "AWS Lambda",
+      "category": "Cloud & Infrastructure",
+      "tier": "Intermediate",
+      "aliases": [
+        "serverless",
+        "cloud functions",
+        "cloudflare workers"
+      ],
+      "prerequisites": [
+        "AWS"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Terraform",
+      "category": "Cloud & Infrastructure",
+      "tier": "Advanced",
+      "aliases": [
+        "iac",
+        "infrastructure as code",
+        "opentofu",
+        "pulumi",
+        "cloudformation"
+      ],
+      "prerequisites": [
+        "AWS"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Linux",
+      "category": "Cloud & Infrastructure",
+      "tier": "Foundational",
+      "aliases": [
+        "ubuntu",
+        "debian",
+        "unix",
+        "rhel",
+        "sysadmin"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Nginx",
+      "category": "Cloud & Infrastructure",
+      "tier": "Intermediate",
+      "aliases": [
+        "reverse proxy",
+        "load balancing",
+        "caddy",
+        "haproxy"
+      ],
+      "prerequisites": [
+        "Linux"
+      ],
+      "estimated_hours": 18
+    },
+    {
+      "canonical_name": "Networking & DNS",
+      "category": "Cloud & Infrastructure",
+      "tier": "Foundational",
+      "aliases": [
+        "tcp/ip",
+        "http/2",
+        "dns",
+        "vpc",
+        "cdn",
+        "cloudflare"
+      ],
+      "prerequisites": [
+        "Linux"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Vercel",
+      "category": "Cloud & Infrastructure",
+      "tier": "Foundational",
+      "aliases": [
+        "netlify",
+        "render",
+        "fly.io",
+        "railway"
+      ],
+      "prerequisites": [
+        "Git"
+      ],
+      "estimated_hours": 10
+    },
+    {
+      "canonical_name": "Docker",
+      "category": "DevOps & CI/CD",
+      "tier": "Intermediate",
+      "aliases": [
+        "containers",
+        "dockerfile",
+        "docker compose",
+        "docker-compose"
+      ],
+      "prerequisites": [
+        "Linux"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Kubernetes",
+      "category": "DevOps & CI/CD",
+      "tier": "Advanced",
+      "aliases": [
+        "k8s",
+        "helm",
+        "kubectl",
+        "openshift",
+        "argo cd"
+      ],
+      "prerequisites": [
+        "Docker",
+        "Linux"
+      ],
+      "estimated_hours": 50
+    },
+    {
+      "canonical_name": "CI/CD",
+      "category": "DevOps & CI/CD",
+      "tier": "Intermediate",
+      "aliases": [
+        "github actions",
+        "gitlab ci",
+        "jenkins",
+        "circleci",
+        "continuous integration"
+      ],
+      "prerequisites": [
+        "Git"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Git",
+      "category": "DevOps & CI/CD",
+      "tier": "Foundational",
+      "aliases": [
+        "github",
+        "gitlab",
+        "bitbucket",
+        "version control"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 12
+    },
+    {
+      "canonical_name": "Prometheus",
+      "category": "DevOps & CI/CD",
+      "tier": "Advanced",
+      "aliases": [
+        "monitoring",
+        "alertmanager"
+      ],
+      "prerequisites": [
+        "Docker"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Grafana",
+      "category": "DevOps & CI/CD",
+      "tier": "Intermediate",
+      "aliases": [
+        "observability",
+        "datadog",
+        "opentelemetry",
+        "splunk",
+        "new relic"
+      ],
+      "prerequisites": [
+        "Prometheus"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Ansible",
+      "category": "DevOps & CI/CD",
+      "tier": "Intermediate",
+      "aliases": [
+        "configuration management",
+        "chef",
+        "puppet"
+      ],
+      "prerequisites": [
+        "Linux"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Site Reliability Engineering",
+      "category": "DevOps & CI/CD",
+      "tier": "Advanced",
+      "aliases": [
+        "sre",
+        "incident response",
+        "slo",
+        "sli",
+        "chaos engineering"
+      ],
+      "prerequisites": [
+        "Kubernetes",
+        "Prometheus"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Apache Spark",
+      "category": "Data Engineering",
+      "tier": "Advanced",
+      "aliases": [
+        "pyspark",
+        "spark",
+        "spark sql",
+        "databricks"
+      ],
+      "prerequisites": [
+        "Python",
+        "SQL"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Apache Kafka",
+      "category": "Data Engineering",
+      "tier": "Advanced",
+      "aliases": [
+        "kafka",
+        "event streaming",
+        "rabbitmq",
+        "pulsar",
+        "kinesis"
+      ],
+      "prerequisites": [
+        "Distributed Systems"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "Apache Airflow",
+      "category": "Data Engineering",
+      "tier": "Intermediate",
+      "aliases": [
+        "airflow",
+        "dagster",
+        "prefect",
+        "workflow orchestration"
+      ],
+      "prerequisites": [
+        "Python",
+        "SQL"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "dbt",
+      "category": "Data Engineering",
+      "tier": "Intermediate",
+      "aliases": [
+        "dbt core",
+        "dbt cloud",
+        "data build tool"
+      ],
+      "prerequisites": [
+        "SQL",
+        "Data Warehousing"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Snowflake",
+      "category": "Data Engineering",
+      "tier": "Intermediate",
+      "aliases": [
+        "snowflake db"
+      ],
+      "prerequisites": [
+        "SQL",
+        "Data Warehousing"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Data Warehousing",
+      "category": "Data Engineering",
+      "tier": "Intermediate",
+      "aliases": [
+        "redshift",
+        "bigquery",
+        "data lake",
+        "data lakehouse",
+        "iceberg",
+        "delta lake"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "ETL / ELT Pipelines",
+      "category": "Data Engineering",
+      "tier": "Intermediate",
+      "aliases": [
+        "etl",
+        "elt",
+        "data pipelines",
+        "data ingestion",
+        "fivetran"
+      ],
+      "prerequisites": [
+        "Python",
+        "SQL"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Pandas",
+      "category": "Data Engineering",
+      "tier": "Foundational",
+      "aliases": [
+        "pandas dataframe",
+        "polars"
+      ],
+      "prerequisites": [
+        "Python"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "NumPy",
+      "category": "Data Engineering",
+      "tier": "Foundational",
+      "aliases": [
+        "numpy",
+        "scipy"
+      ],
+      "prerequisites": [
+        "Python"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Machine Learning",
+      "category": "Machine Learning & AI",
+      "tier": "Intermediate",
+      "aliases": [
+        "ml",
+        "supervised learning",
+        "unsupervised learning",
+        "classical ml"
+      ],
+      "prerequisites": [
+        "Python",
+        "Statistics & Probability"
+      ],
+      "estimated_hours": 60
+    },
+    {
+      "canonical_name": "Scikit-learn",
+      "category": "Machine Learning & AI",
+      "tier": "Intermediate",
+      "aliases": [
+        "sklearn",
+        "scikit learn"
+      ],
+      "prerequisites": [
+        "Python",
+        "Pandas",
+        "NumPy"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "PyTorch",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "torch",
+        "pytorch lightning"
+      ],
+      "prerequisites": [
+        "Python",
+        "Deep Learning"
+      ],
+      "estimated_hours": 50
+    },
+    {
+      "canonical_name": "TensorFlow",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "tf",
+        "keras",
+        "tf2"
+      ],
+      "prerequisites": [
+        "Python",
+        "Deep Learning"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Deep Learning",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "neural networks",
+        "cnn",
+        "rnn",
+        "transformers",
+        "dl"
+      ],
+      "prerequisites": [
+        "Machine Learning",
+        "Linear Algebra"
+      ],
+      "estimated_hours": 60
+    },
+    {
+      "canonical_name": "XGBoost / LightGBM",
+      "category": "Machine Learning & AI",
+      "tier": "Intermediate",
+      "aliases": [
+        "xgboost",
+        "lightgbm",
+        "catboost",
+        "gradient boosting",
+        "gbdt"
+      ],
+      "prerequisites": [
+        "Scikit-learn"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Natural Language Processing",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "nlp",
+        "spacy",
+        "nltk",
+        "text mining",
+        "ner",
+        "tokenization"
+      ],
+      "prerequisites": [
+        "Python",
+        "Machine Learning"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Computer Vision",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "cv",
+        "opencv",
+        "yolo",
+        "image segmentation",
+        "object detection"
+      ],
+      "prerequisites": [
+        "Deep Learning",
+        "PyTorch"
+      ],
+      "estimated_hours": 50
+    },
+    {
+      "canonical_name": "Hugging Face",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "huggingface",
+        "transformers library",
+        "diffusers",
+        "peft"
+      ],
+      "prerequisites": [
+        "PyTorch",
+        "Natural Language Processing"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "MLOps",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "mlflow",
+        "kubeflow",
+        "weights & biases",
+        "wandb",
+        "dvc",
+        "sagemaker",
+        "model deployment"
+      ],
+      "prerequisites": [
+        "Machine Learning",
+        "Docker",
+        "CI/CD"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Explainable AI (SHAP/LIME)",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "shap",
+        "lime",
+        "xai",
+        "model interpretability"
+      ],
+      "prerequisites": [
+        "Scikit-learn"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Feature Engineering",
+      "category": "Machine Learning & AI",
+      "tier": "Intermediate",
+      "aliases": [
+        "feature store",
+        "feast",
+        "feature selection"
+      ],
+      "prerequisites": [
+        "Pandas",
+        "Machine Learning"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Time Series Forecasting",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "arima",
+        "prophet",
+        "statsmodels",
+        "forecasting",
+        "holt-winters"
+      ],
+      "prerequisites": [
+        "Statistics & Probability",
+        "Pandas"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Recommender Systems",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "recsys",
+        "collaborative filtering",
+        "ranking",
+        "learning to rank",
+        "ltr"
+      ],
+      "prerequisites": [
+        "Machine Learning"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "Reinforcement Learning",
+      "category": "Machine Learning & AI",
+      "tier": "Specialized",
+      "aliases": [
+        "rl",
+        "rlhf",
+        "ppo",
+        "gymnasium"
+      ],
+      "prerequisites": [
+        "Deep Learning"
+      ],
+      "estimated_hours": 55
+    },
+    {
+      "canonical_name": "ONNX & Model Optimization",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "onnx",
+        "onnxruntime",
+        "tensorrt",
+        "quantization",
+        "vllm",
+        "triton"
+      ],
+      "prerequisites": [
+        "PyTorch"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Graph Machine Learning",
+      "category": "Machine Learning & AI",
+      "tier": "Specialized",
+      "aliases": [
+        "networkx",
+        "gnn",
+        "graph neural networks",
+        "pyg"
+      ],
+      "prerequisites": [
+        "Machine Learning"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "Large Language Models (LLMs)",
+      "category": "LLMs & GenAI",
+      "tier": "Advanced",
+      "aliases": [
+        "llm",
+        "llms",
+        "generative ai",
+        "genai",
+        "foundation models",
+        "gpt",
+        "claude",
+        "llama"
+      ],
+      "prerequisites": [
+        "Natural Language Processing"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "RAG (Retrieval-Augmented Generation)",
+      "category": "LLMs & GenAI",
+      "tier": "Advanced",
+      "aliases": [
+        "rag",
+        "retrieval augmented generation",
+        "hybrid search",
+        "reranking"
+      ],
+      "prerequisites": [
+        "Large Language Models (LLMs)",
+        "Embeddings"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Embeddings & Semantic Search",
+      "category": "LLMs & GenAI",
+      "tier": "Intermediate",
+      "aliases": [
+        "embeddings",
+        "sentence transformers",
+        "fastembed",
+        "semantic search",
+        "bm25"
+      ],
+      "prerequisites": [
+        "Python",
+        "Natural Language Processing"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "AI Agents & Tool Calling",
+      "category": "LLMs & GenAI",
+      "tier": "Advanced",
+      "aliases": [
+        "ai agents",
+        "agentic ai",
+        "langgraph",
+        "autogen",
+        "crewai",
+        "function calling",
+        "mcp"
+      ],
+      "prerequisites": [
+        "Large Language Models (LLMs)",
+        "RAG (Retrieval-Augmented Generation)"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "LangChain / LlamaIndex",
+      "category": "LLMs & GenAI",
+      "tier": "Intermediate",
+      "aliases": [
+        "langchain",
+        "llamaindex",
+        "haystack",
+        "dspy"
+      ],
+      "prerequisites": [
+        "Python",
+        "Large Language Models (LLMs)"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Prompt Engineering",
+      "category": "LLMs & GenAI",
+      "tier": "Foundational",
+      "aliases": [
+        "prompting",
+        "structured outputs",
+        "few-shot",
+        "chain of thought"
+      ],
+      "prerequisites": [
+        "Large Language Models (LLMs)"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "LLM Fine-Tuning (LoRA/QLoRA)",
+      "category": "LLMs & GenAI",
+      "tier": "Specialized",
+      "aliases": [
+        "fine-tuning",
+        "finetuning",
+        "lora",
+        "qlora",
+        "sft",
+        "dpo"
+      ],
+      "prerequisites": [
+        "PyTorch",
+        "Hugging Face"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "LLM Evaluation & Guardrails",
+      "category": "LLMs & GenAI",
+      "tier": "Advanced",
+      "aliases": [
+        "ragas",
+        "deepeval",
+        "guardrails",
+        "red teaming",
+        "llm evals"
+      ],
+      "prerequisites": [
+        "RAG (Retrieval-Augmented Generation)"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Statistics & Probability",
+      "category": "Data Science & Analytics",
+      "tier": "Foundational",
+      "aliases": [
+        "statistics",
+        "hypothesis testing",
+        "bayesian",
+        "regression",
+        "inferential statistics"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Linear Algebra & Calculus",
+      "category": "Data Science & Analytics",
+      "tier": "Foundational",
+      "aliases": [
+        "linear algebra",
+        "matrix calculus",
+        "optimization"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "A/B Testing & Experimentation",
+      "category": "Data Science & Analytics",
+      "tier": "Intermediate",
+      "aliases": [
+        "ab testing",
+        "experimentation",
+        "causal inference",
+        "uplift modeling"
+      ],
+      "prerequisites": [
+        "Statistics & Probability"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Data Visualization",
+      "category": "Data Science & Analytics",
+      "tier": "Foundational",
+      "aliases": [
+        "matplotlib",
+        "seaborn",
+        "plotly",
+        "storytelling with data"
+      ],
+      "prerequisites": [
+        "Python",
+        "Pandas"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Tableau",
+      "category": "Data Science & Analytics",
+      "tier": "Foundational",
+      "aliases": [
+        "tableau desktop",
+        "tableau server"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Power BI",
+      "category": "Data Science & Analytics",
+      "tier": "Foundational",
+      "aliases": [
+        "powerbi",
+        "dax",
+        "looker",
+        "metabase",
+        "superset"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Excel / Spreadsheets",
+      "category": "Data Science & Analytics",
+      "tier": "Foundational",
+      "aliases": [
+        "excel",
+        "pivot tables",
+        "google sheets"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "Clustering & Dimensionality Reduction",
+      "category": "Data Science & Analytics",
+      "tier": "Intermediate",
+      "aliases": [
+        "umap",
+        "tsne",
+        "t-sne",
+        "pca",
+        "hdbscan",
+        "kmeans",
+        "k-means"
+      ],
+      "prerequisites": [
+        "Scikit-learn"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "React Native",
+      "category": "Mobile",
+      "tier": "Intermediate",
+      "aliases": [
+        "react-native",
+        "expo"
+      ],
+      "prerequisites": [
+        "React",
+        "TypeScript"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "Flutter",
+      "category": "Mobile",
+      "tier": "Intermediate",
+      "aliases": [
+        "flutter sdk"
+      ],
+      "prerequisites": [
+        "Dart"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "iOS Development",
+      "category": "Mobile",
+      "tier": "Intermediate",
+      "aliases": [
+        "ios",
+        "xcode",
+        "uikit",
+        "cocoa"
+      ],
+      "prerequisites": [
+        "Swift"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Android Development",
+      "category": "Mobile",
+      "tier": "Intermediate",
+      "aliases": [
+        "android",
+        "jetpack compose",
+        "android sdk"
+      ],
+      "prerequisites": [
+        "Kotlin"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Application Security (OWASP)",
+      "category": "Security",
+      "tier": "Intermediate",
+      "aliases": [
+        "appsec",
+        "owasp",
+        "owasp top 10",
+        "xss",
+        "csrf",
+        "sql injection"
+      ],
+      "prerequisites": [
+        "REST APIs"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Cloud Security & IAM",
+      "category": "Security",
+      "tier": "Advanced",
+      "aliases": [
+        "iam",
+        "zero trust",
+        "kms",
+        "secrets management",
+        "devsecops"
+      ],
+      "prerequisites": [
+        "AWS"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Penetration Testing",
+      "category": "Security",
+      "tier": "Advanced",
+      "aliases": [
+        "pentesting",
+        "burp suite",
+        "metasploit",
+        "vulnerability assessment"
+      ],
+      "prerequisites": [
+        "Networking & DNS",
+        "Linux"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Cryptography & TLS",
+      "category": "Security",
+      "tier": "Advanced",
+      "aliases": [
+        "tls",
+        "ssl",
+        "pki",
+        "encryption",
+        "hashing"
+      ],
+      "prerequisites": [
+        "Networking & DNS"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "SIEM & Threat Detection",
+      "category": "Security",
+      "tier": "Advanced",
+      "aliases": [
+        "siem",
+        "soc",
+        "threat hunting",
+        "wireshark"
+      ],
+      "prerequisites": [
+        "Networking & DNS",
+        "Linux"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Pytest",
+      "category": "Testing & QA",
+      "tier": "Foundational",
+      "aliases": [
+        "unit testing python",
+        "unittest"
+      ],
+      "prerequisites": [
+        "Python"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "Jest / Vitest",
+      "category": "Testing & QA",
+      "tier": "Foundational",
+      "aliases": [
+        "jest",
+        "vitest",
+        "react testing library"
+      ],
+      "prerequisites": [
+        "JavaScript"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "Playwright / Cypress",
+      "category": "Testing & QA",
+      "tier": "Intermediate",
+      "aliases": [
+        "playwright",
+        "cypress",
+        "selenium",
+        "e2e testing",
+        "test automation"
+      ],
+      "prerequisites": [
+        "JavaScript"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Load & Performance Testing",
+      "category": "Testing & QA",
+      "tier": "Intermediate",
+      "aliases": [
+        "k6",
+        "locust",
+        "jmeter",
+        "benchmarking"
+      ],
+      "prerequisites": [
+        "REST APIs"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "TDD & Automated QA",
+      "category": "Testing & QA",
+      "tier": "Intermediate",
+      "aliases": [
+        "tdd",
+        "bdd",
+        "integration testing",
+        "contract testing"
+      ],
+      "prerequisites": [
+        "Git"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "System Design",
+      "category": "Architecture & Practices",
+      "tier": "Advanced",
+      "aliases": [
+        "high-level design",
+        "scalability",
+        "caching strategies",
+        "sharding",
+        "cap theorem"
+      ],
+      "prerequisites": [
+        "Databases",
+        "Networking & DNS"
+      ],
+      "estimated_hours": 50
+    },
+    {
+      "canonical_name": "Distributed Systems",
+      "category": "Architecture & Practices",
+      "tier": "Advanced",
+      "aliases": [
+        "consensus",
+        "raft",
+        "eventual consistency",
+        "fault tolerance",
+        "message queues"
+      ],
+      "prerequisites": [
+        "System Design"
+      ],
+      "estimated_hours": 55
+    },
+    {
+      "canonical_name": "Data Structures & Algorithms",
+      "category": "Architecture & Practices",
+      "tier": "Foundational",
+      "aliases": [
+        "dsa",
+        "algorithms",
+        "dynamic programming",
+        "graphs",
+        "big-o"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 60
+    },
+    {
+      "canonical_name": "Design Patterns & Clean Code",
+      "category": "Architecture & Practices",
+      "tier": "Intermediate",
+      "aliases": [
+        "solid",
+        "solid principles",
+        "oop",
+        "clean architecture",
+        "ddd"
+      ],
+      "prerequisites": [
+        "Data Structures & Algorithms"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Event-Driven Architecture",
+      "category": "Architecture & Practices",
+      "tier": "Advanced",
+      "aliases": [
+        "eda",
+        "cqrs",
+        "event sourcing",
+        "pub/sub"
+      ],
+      "prerequisites": [
+        "Microservices"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Agile & Scrum",
+      "category": "Architecture & Practices",
+      "tier": "Foundational",
+      "aliases": [
+        "agile",
+        "scrum",
+        "kanban",
+        "jira",
+        "sprint planning"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 10
+    },
+    {
+      "canonical_name": "Technical Writing & Docs",
+      "category": "Architecture & Practices",
+      "tier": "Foundational",
+      "aliases": [
+        "rfc",
+        "adr",
+        "api documentation",
+        "markdown"
+      ],
+      "prerequisites": [],
+      "estimated_hours": 12
+    },
+    {
+      "canonical_name": "Product Analytics & Metrics",
+      "category": "Architecture & Practices",
+      "tier": "Intermediate",
+      "aliases": [
+        "kpi",
+        "funnel analysis",
+        "retention",
+        "posthog",
+        "mixpanel"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Pydantic",
+      "category": "Backend",
+      "tier": "Foundational",
+      "aliases": [
+        "pydantic v2",
+        "data validation python"
+      ],
+      "prerequisites": [
+        "Python"
+      ],
+      "estimated_hours": 12
+    },
+    {
+      "canonical_name": "Prisma / Drizzle ORM",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "prisma orm",
+        "drizzle",
+        "drizzle orm"
+      ],
+      "prerequisites": [
+        "TypeScript",
+        "PostgreSQL"
+      ],
+      "estimated_hours": 18
+    },
+    {
+      "canonical_name": "tRPC",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "trpc",
+        "end-to-end typesafe api"
+      ],
+      "prerequisites": [
+        "TypeScript",
+        "Next.js"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "WebAssembly",
+      "category": "Frontend",
+      "tier": "Specialized",
+      "aliases": [
+        "wasm",
+        "web assembly"
+      ],
+      "prerequisites": [
+        "Rust",
+        "JavaScript"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "Storybook",
+      "category": "Frontend",
+      "tier": "Foundational",
+      "aliases": [
+        "ui component library",
+        "chromatic"
+      ],
+      "prerequisites": [
+        "React"
+      ],
+      "estimated_hours": 12
+    },
+    {
+      "canonical_name": "DuckDB",
+      "category": "Data Engineering",
+      "tier": "Intermediate",
+      "aliases": [
+        "duck db",
+        "in-process olap"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "Polars",
+      "category": "Data Engineering",
+      "tier": "Intermediate",
+      "aliases": [
+        "polars dataframe"
+      ],
+      "prerequisites": [
+        "Python",
+        "Pandas"
+      ],
+      "estimated_hours": 18
+    },
+    {
+      "canonical_name": "Apache Flink",
+      "category": "Data Engineering",
+      "tier": "Advanced",
+      "aliases": [
+        "flink",
+        "stream processing"
+      ],
+      "prerequisites": [
+        "Apache Kafka",
+        "Java"
+      ],
+      "estimated_hours": 45
+    },
+    {
+      "canonical_name": "Apache Iceberg",
+      "category": "Data Engineering",
+      "tier": "Advanced",
+      "aliases": [
+        "iceberg",
+        "delta lake",
+        "open table formats"
+      ],
+      "prerequisites": [
+        "Apache Spark",
+        "Data Warehousing"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "Databricks",
+      "category": "Data Engineering",
+      "tier": "Intermediate",
+      "aliases": [
+        "databricks lakehouse",
+        "unity catalog"
+      ],
+      "prerequisites": [
+        "Apache Spark",
+        "SQL"
+      ],
+      "estimated_hours": 30
+    },
+    {
+      "canonical_name": "MLflow",
+      "category": "Machine Learning & AI",
+      "tier": "Intermediate",
+      "aliases": [
+        "ml flow",
+        "experiment tracking",
+        "model registry"
+      ],
+      "prerequisites": [
+        "Python",
+        "Machine Learning"
+      ],
+      "estimated_hours": 18
+    },
+    {
+      "canonical_name": "Weights & Biases",
+      "category": "Machine Learning & AI",
+      "tier": "Intermediate",
+      "aliases": [
+        "wandb",
+        "w&b"
+      ],
+      "prerequisites": [
+        "PyTorch"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "Ray",
+      "category": "Machine Learning & AI",
+      "tier": "Advanced",
+      "aliases": [
+        "ray cluster",
+        "ray serve",
+        "distributed python"
+      ],
+      "prerequisites": [
+        "Python",
+        "Distributed Systems"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "CUDA & GPU Programming",
+      "category": "Machine Learning & AI",
+      "tier": "Specialized",
+      "aliases": [
+        "cuda",
+        "triton kernels",
+        "gpu acceleration"
+      ],
+      "prerequisites": [
+        "C++",
+        "PyTorch"
+      ],
+      "estimated_hours": 55
+    },
+    {
+      "canonical_name": "vLLM / Local Inference",
+      "category": "LLMs & GenAI",
+      "tier": "Advanced",
+      "aliases": [
+        "vllm",
+        "ollama",
+        "llama.cpp",
+        "tgi",
+        "llm serving"
+      ],
+      "prerequisites": [
+        "Large Language Models (LLMs)",
+        "Docker"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Model Context Protocol (MCP)",
+      "category": "LLMs & GenAI",
+      "tier": "Advanced",
+      "aliases": [
+        "mcp",
+        "mcp server",
+        "model context protocol"
+      ],
+      "prerequisites": [
+        "AI Agents & Tool Calling",
+        "TypeScript"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "LangGraph",
+      "category": "LLMs & GenAI",
+      "tier": "Advanced",
+      "aliases": [
+        "lang graph",
+        "stateful agents"
+      ],
+      "prerequisites": [
+        "LangChain / LlamaIndex",
+        "AI Agents & Tool Calling"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "OpenTelemetry",
+      "category": "DevOps & CI/CD",
+      "tier": "Advanced",
+      "aliases": [
+        "otel",
+        "distributed tracing",
+        "jaeger"
+      ],
+      "prerequisites": [
+        "Docker",
+        "Grafana"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Helm",
+      "category": "DevOps & CI/CD",
+      "tier": "Advanced",
+      "aliases": [
+        "helm charts",
+        "kustomize"
+      ],
+      "prerequisites": [
+        "Kubernetes"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Argo CD & GitOps",
+      "category": "DevOps & CI/CD",
+      "tier": "Advanced",
+      "aliases": [
+        "argocd",
+        "argo cd",
+        "fluxcd",
+        "gitops"
+      ],
+      "prerequisites": [
+        "Kubernetes",
+        "CI/CD"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "HashiCorp Vault",
+      "category": "Security",
+      "tier": "Advanced",
+      "aliases": [
+        "vault",
+        "secret rotation",
+        "kms"
+      ],
+      "prerequisites": [
+        "Cloud Security & IAM"
+      ],
+      "estimated_hours": 25
+    },
+    {
+      "canonical_name": "Cloudflare Workers / Edge",
+      "category": "Cloud & Infrastructure",
+      "tier": "Intermediate",
+      "aliases": [
+        "cloudflare",
+        "edge functions",
+        "edge computing"
+      ],
+      "prerequisites": [
+        "TypeScript",
+        "Networking & DNS"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "RabbitMQ",
+      "category": "Backend",
+      "tier": "Intermediate",
+      "aliases": [
+        "amqp",
+        "message broker",
+        "sqs"
+      ],
+      "prerequisites": [
+        "Backend"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Looker",
+      "category": "Data Science & Analytics",
+      "tier": "Intermediate",
+      "aliases": [
+        "lookml",
+        "looker studio"
+      ],
+      "prerequisites": [
+        "SQL"
+      ],
+      "estimated_hours": 20
+    },
+    {
+      "canonical_name": "Bayesian Inference",
+      "category": "Data Science & Analytics",
+      "tier": "Advanced",
+      "aliases": [
+        "pymc",
+        "stan",
+        "mcmc",
+        "bayesian modeling"
+      ],
+      "prerequisites": [
+        "Statistics & Probability",
+        "Python"
+      ],
+      "estimated_hours": 40
+    },
+    {
+      "canonical_name": "Causal Inference",
+      "category": "Data Science & Analytics",
+      "tier": "Advanced",
+      "aliases": [
+        "dowhy",
+        "econml",
+        "propensity score",
+        "did"
+      ],
+      "prerequisites": [
+        "Statistics & Probability",
+        "A/B Testing & Experimentation"
+      ],
+      "estimated_hours": 35
+    },
+    {
+      "canonical_name": "SHAP / Interpretability",
+      "category": "Data Science & Analytics",
+      "tier": "Intermediate",
+      "aliases": [
+        "shap values",
+        "partial dependence",
+        "feature attribution"
+      ],
+      "prerequisites": [
+        "Scikit-learn"
+      ],
+      "estimated_hours": 15
+    },
+    {
+      "canonical_name": "OAuth 2.0 / OIDC",
+      "category": "Security",
+      "tier": "Intermediate",
+      "aliases": [
+        "openid connect",
+        "saml",
+        "passkeys",
+        "webauthn"
+      ],
+      "prerequisites": [
+        "Authentication & OAuth2"
+      ],
+      "estimated_hours": 20
+    }
+  ]
+}

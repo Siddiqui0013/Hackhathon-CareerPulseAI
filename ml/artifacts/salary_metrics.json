@@ -1,0 +1,183 @@
+{
+  "training_rows": 4495,
+  "feature_count": 109,
+  "base_salary_usd": 148260.0,
+  "models": {
+    "Ridge_Regression": {
+      "mae_usd": 11878.0,
+      "rmse_usd": 15523.0,
+      "r2": 0.8981,
+      "mape_pct": 7.55,
+      "cv5_r2_mean": 0.9079,
+      "cv5_mae_usd_mean": 11399.0
+    },
+    "Random_Forest": {
+      "mae_usd": 11588.0,
+      "rmse_usd": 14736.0,
+      "r2": 0.9082,
+      "mape_pct": 7.48,
+      "cv5_r2_mean": 0.9054,
+      "cv5_mae_usd_mean": 11523.0
+    },
+    "LightGBM_Primary": {
+      "mae_usd": 11433.0,
+      "rmse_usd": 14724.0,
+      "r2": 0.9083,
+      "mape_pct": 7.36,
+      "cv5_r2_mean": 0.9091,
+      "cv5_mae_usd_mean": 11321.0
+    }
+  },
+  "global_shap_importance": [
+    {
+      "feature": "Seniority Level",
+      "raw_feature": "seniority_level",
+      "mean_abs_shap_usd": 29232.0,
+      "mean_log_shap": 0.00818
+    },
+    {
+      "feature": "Location Market Tier",
+      "raw_feature": "location_tier",
+      "mean_abs_shap_usd": 15737.0,
+      "mean_log_shap": 0.00429
+    },
+    {
+      "feature": "Advanced/Specialized Skills",
+      "raw_feature": "advanced_skill_count",
+      "mean_abs_shap_usd": 12421.0,
+      "mean_log_shap": 0.00124
+    },
+    {
+      "feature": "Role: Data Analytics",
+      "raw_feature": "role_Data_Analytics",
+      "mean_abs_shap_usd": 3338.0,
+      "mean_log_shap": 0.00268
+    },
+    {
+      "feature": "AWS",
+      "raw_feature": "skill_AWS",
+      "mean_abs_shap_usd": 2087.0,
+      "mean_log_shap": -0.00074
+    },
+    {
+      "feature": "Role: AI / LLM Engineering",
+      "raw_feature": "role_AI_LLM_Engineering",
+      "mean_abs_shap_usd": 2063.0,
+      "mean_log_shap": -0.00063
+    },
+    {
+      "feature": "Role: QA & Test Automation",
+      "raw_feature": "role_QA_Test_Automation",
+      "mean_abs_shap_usd": 1712.0,
+      "mean_log_shap": -7e-05
+    },
+    {
+      "feature": "Excel / Spreadsheets",
+      "raw_feature": "skill_Excel_Spreadsheets",
+      "mean_abs_shap_usd": 1561.0,
+      "mean_log_shap": 0.00113
+    },
+    {
+      "feature": "PostgreSQL",
+      "raw_feature": "skill_PostgreSQL",
+      "mean_abs_shap_usd": 1537.0,
+      "mean_log_shap": 7e-05
+    },
+    {
+      "feature": "FastAPI",
+      "raw_feature": "skill_FastAPI",
+      "mean_abs_shap_usd": 1389.0,
+      "mean_log_shap": 0.0002
+    },
+    {
+      "feature": "Docker",
+      "raw_feature": "skill_Docker",
+      "mean_abs_shap_usd": 981.0,
+      "mean_log_shap": -0.00013
+    },
+    {
+      "feature": "PyTorch",
+      "raw_feature": "skill_PyTorch",
+      "mean_abs_shap_usd": 796.0,
+      "mean_log_shap": -0.00037
+    },
+    {
+      "feature": "Kubernetes",
+      "raw_feature": "skill_Kubernetes",
+      "mean_abs_shap_usd": 719.0,
+      "mean_log_shap": -0.00057
+    },
+    {
+      "feature": "Snowflake",
+      "raw_feature": "skill_Snowflake",
+      "mean_abs_shap_usd": 605.0,
+      "mean_log_shap": 0.00048
+    },
+    {
+      "feature": "System Design",
+      "raw_feature": "skill_System_Design",
+      "mean_abs_shap_usd": 603.0,
+      "mean_log_shap": 0.00017
+    },
+    {
+      "feature": "Remote Work Mode",
+      "raw_feature": "is_remote",
+      "mean_abs_shap_usd": 584.0,
+      "mean_log_shap": 0.00128
+    },
+    {
+      "feature": "Total Verified Skills",
+      "raw_feature": "skill_count",
+      "mean_abs_shap_usd": 480.0,
+      "mean_log_shap": -0.00046
+    },
+    {
+      "feature": "Large Language Models (LLMs)",
+      "raw_feature": "skill_Large_Language_Models_LLMs",
+      "mean_abs_shap_usd": 462.0,
+      "mean_log_shap": -0.00013
+    },
+    {
+      "feature": "TypeScript",
+      "raw_feature": "skill_TypeScript",
+      "mean_abs_shap_usd": 445.0,
+      "mean_log_shap": 0.00062
+    },
+    {
+      "feature": "Linux",
+      "raw_feature": "skill_Linux",
+      "mean_abs_shap_usd": 403.0,
+      "mean_log_shap": 0.00034
+    },
+    {
+      "feature": "Product Analytics & Metrics",
+      "raw_feature": "skill_Product_Analytics_Metrics",
+      "mean_abs_shap_usd": 397.0,
+      "mean_log_shap": 0.00101
+    },
+    {
+      "feature": "Statistics & Probability",
+      "raw_feature": "skill_Statistics_Probability",
+      "mean_abs_shap_usd": 359.0,
+      "mean_log_shap": -0.00016
+    },
+    {
+      "feature": "Playwright / Cypress",
+      "raw_feature": "skill_Playwright_Cypress",
+      "mean_abs_shap_usd": 357.0,
+      "mean_log_shap": -7e-05
+    },
+    {
+      "feature": "Distributed Systems",
+      "raw_feature": "skill_Distributed_Systems",
+      "mean_abs_shap_usd": 336.0,
+      "mean_log_shap": 0.00017
+    },
+    {
+      "feature": "TDD & Automated QA",
+      "raw_feature": "skill_TDD_Automated_QA",
+      "mean_abs_shap_usd": 329.0,
+      "mean_log_shap": -8e-05
+    }
+  ]
+}
