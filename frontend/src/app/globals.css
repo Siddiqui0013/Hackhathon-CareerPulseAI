@@ -1,8 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #020617;
-  --foreground: #f8fafc;
+  color-scheme: light;
+  --background: #f9fafb;
+  --foreground: #111827;
+  --primary: #2563eb;
+  --secondary: #059669;
 }
 
 @theme inline {
@@ -12,8 +15,33 @@
   --font-mono: var(--font-geist-mono);
 }
 
+html,
 body {
-  background: var(--background);
-  color: var(--foreground);
+  background-color: #f9fafb;
+  color: #111827;
   font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+}
+
+/* Force React Flow into crisp light mode regardless of OS color scheme */
+.react-flow {
+  color-scheme: light !important;
+  --xy-background-color: #f9fafb !important;
+  --xy-controls-button-background-color: #ffffff !important;
+  --xy-controls-button-color: #374151 !important;
+  --xy-controls-button-border-color: #e5e7eb !important;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d4d4d8;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a1a1aa;
 }

@@ -28,13 +28,13 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} dark h-full antialiased`}
+      className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-slate-950 text-slate-100 flex">
+      <body className="min-h-full bg-neutral-50 text-neutral-900 flex">
         <ProfileProvider>
           <Sidebar />
-          <main className="flex-1 min-w-0 overflow-y-auto bg-[radial-gradient(ellipse_at_top_right,_rgba(79,70,229,0.12),_transparent_50%),radial-gradient(ellipse_at_bottom_left,_rgba(6,182,212,0.08),_transparent_50%)]">
-            <div className="p-6 md:p-8">{children}</div>
+          <main className="flex-1 min-w-0 overflow-y-auto bg-neutral-50">
+            <div className="px-6 py-7 md:px-10 md:py-8">{children}</div>
           </main>
         </ProfileProvider>
       </body>

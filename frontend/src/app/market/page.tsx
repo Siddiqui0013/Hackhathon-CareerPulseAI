@@ -16,7 +16,6 @@ import {
   YAxis,
   ZAxis,
 } from "recharts";
-import { Compass, Flame, Layers, TrendingDown, TrendingUp } from "lucide-react";
 import {
   api,
   formatUSD,
@@ -26,19 +25,14 @@ import {
   type SkillTrendsResponse,
 } from "@/lib/api";
 import { useActiveProfile } from "@/context/ProfileContext";
+import { Badge, BTN_SECONDARY, Card, MetricCard, PageHeader } from "@/components/ui";
 
+// Restrained monochrome/blue/emerald palette for cluster dots (no loud neon)
 const CLUSTER_COLORS = [
-  "#6366f1", "#06b6d4", "#10b981", "#f59e0b", "#ec4899",
-  "#8b5cf6", "#14b8a6", "#f97316", "#3b82f6", "#84cc16",
-  "#ef4444", "#a855f7", "#22d3ee", "#eab308", "#fb7185",
+  "#2563eb", "#059669", "#1d4ed8", "#047857", "#3b82f6",
+  "#10b981", "#60a5fa", "#34d399", "#475569", "#64748b",
+  "#1e40af", "#065f46", "#94a3b8", "#334155", "#0f766e",
 ];
-
-const MOMENTUM_STYLES: Record<string, string> = {
-  Emerging: "bg-emerald-500/15 text-emerald-300 border-emerald-500/30",
-  Rising: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
-  Stable: "bg-slate-700/60 text-slate-300 border-slate-600",
-  Cooling: "bg-rose-500/15 text-rose-300 border-rose-500/30",
-};
 
 export default function MarketPage() {
   const { profile } = useActiveProfile();
@@ -72,7 +66,6 @@ export default function MarketPage() {
     return trends.skills.filter((s) => s.momentum === momentumFilter);
   }, [trends, momentumFilter]);
 
-  // Group scatter points by cluster_id for multi-colored Recharts ScatterChart
   const clusterGroups = useMemo(() => {
     if (!landscape) return [];
     const map = new Map<number, typeof landscape.points>();
@@ -91,7 +84,6 @@ export default function MarketPage() {
     }));
   }, [landscape, activeCluster]);
 
-  // Combine history + forecast series for selected skill
   const forecastSeries = useMemo(() => {
     if (!selectedSkill) return [];
     const hist = selectedSkill.history.map((h) => ({
@@ -115,85 +107,76 @@ export default function MarketPage() {
 
   if (loading) {
     return (
-      <div className="max-w-6xl mx-auto py-16 text-center text-sm text-slate-400">
-        Loading 4,542 tech job postings, UMAP clusters, and Holt-Winters forecasts...
+      <div className="max-w-6xl mx-auto py-16 text-center text-sm text-neutral-500">
+        Loading job market analytics...
       </div>
     );
   }
 
   return (
     <div className="max-w-6xl mx-auto space-y-6">
-      <div>
-        <span className="text-xs font-mono text-cyan-400">MODULE 02</span>
-        <h1 className="text-2xl font-bold text-white tracking-tight">
-          Job Market Intelligence
-        </h1>
-        <p className="text-sm text-slate-400 mt-1">
-          Live & 24-month historical Tech/CS market analytics, 2D UMAP + HDBSCAN role discovery, and 6-month Holt-Winters skill demand forecasting.
-        </p>
-      </div>
+      <PageHeader
+        moduleNum="02"
+        title="Job Market Intelligence"
+        subtitle="Live & 24-month historical Tech/CS market analytics, 2D UMAP + HDBSCAN role discovery, and 6-month Holt-Winters skill forecasts."
+      />
 
-      {/* Market KPI Strip */}
       {overview && (
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
-          <KpiBox
+          <MetricCard
             label="Jobs Analyzed"
             value={overview.kpis.total_jobs_analyzed.toLocaleString()}
-            sub={`${overview.kpis.live_api_jobs} live API + 24m historical`}
-            icon={<Compass className="h-4 w-4 text-cyan-400" />}
+            sub={`${overview.kpis.live_api_jobs} live API + 24m history`}
           />
-          <KpiBox
+          <MetricCard
             label="Median Tech Salary"
             value={formatUSD(overview.kpis.median_tech_salary_usd)}
             sub={`75th percentile: ${formatUSD(overview.kpis.p75_tech_salary_usd)}`}
-            icon={<TrendingUp className="h-4 w-4 text-emerald-400" />}
+            tone="secondary"
           />
-          <KpiBox
-            label="Discovered Role Clusters"
-            value={`${overview.kpis.discovered_clusters} Archetypes`}
-            sub={`UMAP + HDBSCAN · ${overview.kpis.remote_share_pct}% Remote`}
-            icon={<Layers className="h-4 w-4 text-indigo-400" />}
+          <MetricCard
+            label="Role Archetypes"
+            value={`${overview.kpis.discovered_clusters} Clusters`}
+            sub={`UMAP + HDBSCAN · ${overview.kpis.remote_share_pct}% remote`}
+            tone="primary"
           />
-          <KpiBox
+          <MetricCard
             label="Fastest Rising Skill"
             value={overview.kpis.fastest_growing_skill}
             sub={`+${overview.kpis.fastest_growing_yoy_pct}% YoY momentum`}
-            icon={<Flame className="h-4 w-4 text-amber-400" />}
+            tone="secondary"
           />
         </div>
       )}
 
-      {/* 2D UMAP Career Landscape Map */}
+      {/* 2D UMAP Landscape */}
       {landscape && (
-        <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5 space-y-4">
+        <Card className="space-y-4">
           <div className="flex flex-wrap items-start justify-between gap-3">
             <div>
-              <h2 className="text-sm font-semibold text-white">
+              <h2 className="text-sm font-semibold text-neutral-900">
                 2D UMAP + HDBSCAN Career Landscape ({landscape.points.length} Sampled Roles)
               </h2>
-              <p className="text-xs text-slate-400 mt-0.5">
-                384-dim FastEmbed job vectors projected into 2D semantic space and auto-labeled via c-TF-IDF.
+              <p className="text-xs text-neutral-500 mt-0.5">
+                384-dim job embeddings projected into 2D space.
                 {profile
-                  ? ` Your profile (${profile.name}) is plotted as the glowing gold marker.`
-                  : " Load a profile in Module 01 to see 'You Are Here' on the map."}
+                  ? ` Your profile (${profile.name}) is shown as the black star marker.`
+                  : " Load a profile in Module 01 to plot your position."}
               </p>
             </div>
             {activeCluster !== null && (
-              <button
-                onClick={() => setActiveCluster(null)}
-                className="text-xs rounded-lg border border-slate-700 bg-slate-800 px-3 py-1 text-slate-200 hover:bg-slate-700 cursor-pointer"
-              >
-                Show All 15 Clusters
+              <button onClick={() => setActiveCluster(null)} className={BTN_SECONDARY}>
+                Show All Clusters
               </button>
             )}
           </div>
 
-          <div className="h-[380px] w-full rounded-xl bg-slate-950/70 border border-slate-800/80 p-2">
+          <div className="h-[360px] w-full rounded-lg bg-neutral-50 border border-neutral-200 p-2">
             <ResponsiveContainer width="100%" height="100%">
               <ScatterChart margin={{ top: 16, right: 16, bottom: 16, left: 8 }}>
-                <CartesianGrid stroke="#1e293b" strokeDasharray="3 3" />
-                <XAxis type="number" dataKey="x" name="UMAP-1" tick={{ fill: "#64748b", fontSize: 10 }} />
-                <YAxis type="number" dataKey="y" name="UMAP-2" tick={{ fill: "#64748b", fontSize: 10 }} />
+                <CartesianGrid stroke="#e5e7eb" strokeDasharray="3 3" />
+                <XAxis type="number" dataKey="x" name="UMAP-1" tick={{ fill: "#6b7280", fontSize: 10 }} />
+                <YAxis type="number" dataKey="y" name="UMAP-2" tick={{ fill: "#6b7280", fontSize: 10 }} />
                 <ZAxis range={[22, 22]} />
                 <Tooltip
                   cursor={{ strokeDasharray: "3 3" }}
@@ -202,18 +185,18 @@ export default function MarketPage() {
                     const p = payload[0].payload;
                     if (p.isUser) {
                       return (
-                        <div className="rounded-lg border border-amber-400/60 bg-slate-950 p-2.5 text-xs shadow-xl">
-                          <p className="font-bold text-amber-300">★ YOU ARE HERE ({p.title})</p>
-                          <p className="text-slate-300 mt-0.5">{p.role_family}</p>
+                        <div className="rounded-lg border border-blue-600 bg-white p-2.5 text-xs shadow-md">
+                          <p className="font-semibold text-blue-700">★ YOU ARE HERE ({p.title})</p>
+                          <p className="text-neutral-600 mt-0.5">{p.role_family}</p>
                         </div>
                       );
                     }
                     return (
-                      <div className="rounded-lg border border-slate-700 bg-slate-950 p-2.5 text-xs shadow-xl max-w-xs">
-                        <p className="font-semibold text-white">{p.title}</p>
-                        <p className="text-slate-400">{p.company} · {p.seniority}</p>
-                        <p className="text-cyan-300 font-mono mt-1">{formatUSD(p.salary_mid)}</p>
-                        <p className="text-[10px] text-indigo-300 mt-1">{p.cluster_label}</p>
+                      <div className="rounded-lg border border-neutral-200 bg-white p-2.5 text-xs shadow-md max-w-xs">
+                        <p className="font-semibold text-neutral-900">{p.title}</p>
+                        <p className="text-neutral-500">{p.company} · {p.seniority}</p>
+                        <p className="text-emerald-700 font-mono font-semibold mt-1">{formatUSD(p.salary_mid)}</p>
+                        <p className="text-[10px] text-neutral-500 mt-1">{p.cluster_label}</p>
                       </div>
                     );
                   }}
@@ -224,7 +207,7 @@ export default function MarketPage() {
                     name={g.label}
                     data={g.points}
                     fill={g.color}
-                    fillOpacity={0.68}
+                    fillOpacity={0.62}
                   />
                 ))}
                 {profile && (
@@ -239,7 +222,7 @@ export default function MarketPage() {
                         isUser: true,
                       },
                     ]}
-                    fill="#fbbf24"
+                    fill="#111827"
                     shape="star"
                   />
                 )}
@@ -247,18 +230,15 @@ export default function MarketPage() {
             </ResponsiveContainer>
           </div>
 
-          {/* Clickable Cluster Legend Chips */}
           <div className="flex flex-wrap gap-1.5">
             {landscape.clusters.map((c) => (
               <button
                 key={c.cluster_id}
-                onClick={() =>
-                  setActiveCluster(activeCluster === c.cluster_id ? null : c.cluster_id)
-                }
-                className={`inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] border transition-all cursor-pointer ${
+                onClick={() => setActiveCluster(activeCluster === c.cluster_id ? null : c.cluster_id)}
+                className={`inline-flex items-center gap-1.5 rounded-md px-2.5 py-1 text-[11px] border transition-colors cursor-pointer ${
                   activeCluster === c.cluster_id
-                    ? "border-white bg-slate-800 text-white"
-                    : "border-slate-800 bg-slate-950/60 text-slate-300 hover:border-slate-600"
+                    ? "border-blue-600 bg-blue-50 text-blue-700 font-medium"
+                    : "border-neutral-200 bg-white text-neutral-700 hover:bg-neutral-50"
                 }`}
               >
                 <span
@@ -266,22 +246,20 @@ export default function MarketPage() {
                   style={{ backgroundColor: CLUSTER_COLORS[c.cluster_id % CLUSTER_COLORS.length] }}
                 />
                 <span>{c.dominant_role_family}</span>
-                <span className="font-mono text-slate-500">({c.job_count})</span>
+                <span className="font-mono text-neutral-400">({c.job_count})</span>
               </button>
             ))}
           </div>
-        </div>
+        </Card>
       )}
 
-      {/* Holt-Winters Skill Demand Forecaster */}
+      {/* Skill Demand Forecaster */}
       {trends && (
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-4">
-          <div className="lg:col-span-2 rounded-2xl border border-slate-800 bg-slate-900/60 p-5 flex flex-col max-h-[430px]">
-            <div className="flex items-center justify-between mb-3">
-              <h2 className="text-sm font-semibold text-white">
-                Skill Demand Momentum ({trends.skills.length})
-              </h2>
-            </div>
+          <Card className="lg:col-span-2 flex flex-col max-h-[430px]">
+            <h2 className="text-sm font-semibold text-neutral-900 mb-3">
+              Skill Demand Momentum ({trends.skills.length})
+            </h2>
             <div className="flex flex-wrap gap-1.5 mb-3">
               {["All", "Emerging", "Rising", "Stable", "Cooling"].map((m) => (
                 <button
@@ -289,8 +267,8 @@ export default function MarketPage() {
                   onClick={() => setMomentumFilter(m)}
                   className={`rounded-md px-2.5 py-1 text-[11px] font-medium border cursor-pointer transition-colors ${
                     momentumFilter === m
-                      ? "bg-indigo-500/20 border-indigo-500/50 text-indigo-200"
-                      : "bg-slate-950/70 border-slate-800 text-slate-400 hover:text-slate-200"
+                      ? "bg-blue-600 border-blue-600 text-white"
+                      : "bg-white border-neutral-200 text-neutral-600 hover:bg-neutral-50"
                   }`}
                 >
                   {m}
@@ -298,73 +276,63 @@ export default function MarketPage() {
               ))}
             </div>
             <div className="overflow-y-auto space-y-1.5 pr-1 flex-1">
-              {filteredTrends.map((sk) => (
-                <button
-                  key={sk.skill}
-                  onClick={() => setSelectedSkill(sk)}
-                  className={`w-full rounded-lg border px-3 py-2 flex items-center justify-between text-left transition-colors cursor-pointer ${
-                    selectedSkill?.skill === sk.skill
-                      ? "border-cyan-500/60 bg-cyan-500/10"
-                      : "border-slate-800/80 bg-slate-950/50 hover:border-slate-700"
-                  }`}
-                >
-                  <div className="min-w-0">
-                    <p className="text-xs font-medium text-white truncate">{sk.skill}</p>
-                    <p className="text-[10px] text-slate-500">
-                      Share: {sk.current_share_pct}% → {sk.projected_6m_share_pct}% (6m)
-                    </p>
-                  </div>
-                  <div className="flex items-center gap-2 shrink-0">
-                    <span
-                      className={`text-xs font-mono font-semibold flex items-center gap-0.5 ${
-                        sk.yoy_growth_pct >= 0 ? "text-emerald-400" : "text-rose-400"
-                      }`}
-                    >
-                      {sk.yoy_growth_pct >= 0 ? (
-                        <TrendingUp className="h-3 w-3" />
-                      ) : (
-                        <TrendingDown className="h-3 w-3" />
-                      )}
-                      {sk.yoy_growth_pct >= 0 ? "+" : ""}
-                      {sk.yoy_growth_pct}%
-                    </span>
-                    <span
-                      className={`text-[10px] px-1.5 py-0.5 rounded border ${
-                        MOMENTUM_STYLES[sk.momentum] || ""
-                      }`}
-                    >
-                      {sk.momentum}
-                    </span>
-                  </div>
-                </button>
-              ))}
+              {filteredTrends.map((sk) => {
+                const selected = selectedSkill?.skill === sk.skill;
+                return (
+                  <button
+                    key={sk.skill}
+                    onClick={() => setSelectedSkill(sk)}
+                    className={`w-full rounded-lg border px-3 py-2 flex items-center justify-between text-left transition-colors cursor-pointer ${
+                      selected
+                        ? "border-blue-600 bg-blue-50/50"
+                        : "border-neutral-200 bg-white hover:bg-neutral-50"
+                    }`}
+                  >
+                    <div className="min-w-0">
+                      <p className="text-xs font-semibold text-neutral-900 truncate">{sk.skill}</p>
+                      <p className="text-[10px] text-neutral-500">
+                        {sk.current_share_pct}% → {sk.projected_6m_share_pct}% (6m)
+                      </p>
+                    </div>
+                    <div className="flex items-center gap-2 shrink-0">
+                      <span
+                        className={`text-xs font-mono font-semibold ${
+                          sk.yoy_growth_pct >= 0 ? "text-emerald-700" : "text-neutral-500"
+                        }`}
+                      >
+                        {sk.yoy_growth_pct >= 0 ? "+" : ""}
+                        {sk.yoy_growth_pct}%
+                      </span>
+                      <Badge variant={sk.momentum === "Emerging" ? "secondary" : sk.momentum === "Rising" ? "primary" : "neutral"}>
+                        {sk.momentum}
+                      </Badge>
+                    </div>
+                  </button>
+                );
+              })}
             </div>
-          </div>
+          </Card>
 
-          <div className="lg:col-span-3 rounded-2xl border border-slate-800 bg-slate-900/60 p-5 flex flex-col justify-between">
+          <Card className="lg:col-span-3 flex flex-col justify-between">
             {selectedSkill && (
               <>
                 <div className="flex flex-wrap items-start justify-between gap-2 mb-3">
                   <div>
                     <div className="flex items-center gap-2">
-                      <h3 className="text-base font-bold text-white">
+                      <h3 className="text-base font-semibold text-neutral-900">
                         {selectedSkill.skill}
                       </h3>
-                      <span
-                        className={`text-[10px] px-2 py-0.5 rounded border ${
-                          MOMENTUM_STYLES[selectedSkill.momentum] || ""
-                        }`}
-                      >
+                      <Badge variant={selectedSkill.momentum === "Emerging" ? "secondary" : "neutral"}>
                         {selectedSkill.momentum}
-                      </span>
+                      </Badge>
                     </div>
-                    <p className="text-xs text-slate-400 mt-0.5">
-                      24-month observed posting share (%) + 6-month Holt Damped Exponential Smoothing forecast with 95% confidence band.
+                    <p className="text-xs text-neutral-500 mt-0.5">
+                      24-month historical share (Blue) + 6-month Holt forecast with 95% CI (Emerald).
                     </p>
                   </div>
                   <div className="text-right">
-                    <p className="text-xs text-slate-400">Projected 6m Share</p>
-                    <p className="text-lg font-mono font-bold text-cyan-300">
+                    <p className="text-[11px] text-neutral-500">6m Projected Share</p>
+                    <p className="text-lg font-mono font-semibold text-emerald-700">
                       {selectedSkill.projected_6m_share_pct}%
                     </p>
                   </div>
@@ -372,145 +340,73 @@ export default function MarketPage() {
                 <div className="h-72 w-full">
                   <ResponsiveContainer width="100%" height="100%">
                     <ComposedChart data={forecastSeries} margin={{ top: 8, right: 16, left: 0, bottom: 8 }}>
-                      <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                      <XAxis dataKey="month" tick={{ fill: "#94a3b8", fontSize: 10 }} minTickGap={24} />
-                      <YAxis tick={{ fill: "#94a3b8", fontSize: 11 }} tickFormatter={(v) => `${v}%`} />
+                      <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
+                      <XAxis dataKey="month" tick={{ fill: "#6b7280", fontSize: 10 }} minTickGap={24} />
+                      <YAxis tick={{ fill: "#6b7280", fontSize: 11 }} tickFormatter={(v) => `${v}%`} />
                       <Tooltip
-                        contentStyle={{
-                          backgroundColor: "#0f172a",
-                          borderColor: "#334155",
-                          borderRadius: "8px",
-                          fontSize: "12px",
-                        }}
+                        contentStyle={{ backgroundColor: "#ffffff", borderColor: "#d1d5db", borderRadius: "8px", fontSize: "12px", color: "#111827" }}
                       />
-                      <Area
-                        type="monotone"
-                        dataKey="ci_band"
-                        fill="#06b6d4"
-                        fillOpacity={0.18}
-                        stroke="none"
-                        name="95% CI"
-                      />
-                      <Line
-                        type="monotone"
-                        dataKey="historical"
-                        stroke="#818cf8"
-                        strokeWidth={2.2}
-                        dot={false}
-                        name="Historical Share %"
-                      />
-                      <Line
-                        type="monotone"
-                        dataKey="projected"
-                        stroke="#22d3ee"
-                        strokeWidth={2.5}
-                        strokeDasharray="6 4"
-                        dot={{ r: 3 }}
-                        name="Holt 6m Forecast %"
-                      />
+                      <Area type="monotone" dataKey="ci_band" fill="#059669" fillOpacity={0.12} stroke="none" name="95% CI" />
+                      <Line type="monotone" dataKey="historical" stroke="#2563eb" strokeWidth={2} dot={false} name="Historical %" />
+                      <Line type="monotone" dataKey="projected" stroke="#059669" strokeWidth={2.2} strokeDasharray="5 4" dot={{ r: 3 }} name="Forecast %" />
                     </ComposedChart>
                   </ResponsiveContainer>
                 </div>
-                <p className="text-[11px] text-slate-500 mt-2">
-                  Backtest validation: Holt Damped MAE = {String(trends.evaluation.holt_damped_mae_pp)}pp vs Naive {String(trends.evaluation.naive_baseline_mae_pp)}pp ({String(trends.evaluation.mae_improvement_vs_naive_pct)}% error reduction).
+                <p className="text-[11px] text-neutral-500 mt-2">
+                  Backtest MAE: {String(trends.evaluation.holt_damped_mae_pp)}pp vs Naive {String(trends.evaluation.naive_baseline_mae_pp)}pp (+{String(trends.evaluation.mae_improvement_vs_naive_pct)}% improvement).
                 </p>
               </>
             )}
-          </div>
+          </Card>
         </div>
       )}
 
-      {/* Role Family Salary Benchmarks + Top Paying Skills */}
+      {/* Salary Benchmarks & Top Paying Skills */}
       {overview && (
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
-            <h3 className="text-sm font-semibold text-white mb-4">
-              Median Salary by Tech Role Family (USD)
+          <Card>
+            <h3 className="text-sm font-semibold text-neutral-900 mb-4">
+              Median Salary by Role Family (USD)
             </h3>
             <div className="h-72 w-full">
               <ResponsiveContainer width="100%" height="100%">
-                <BarChart
-                  data={overview.role_benchmarks.slice(0, 10)}
-                  layout="vertical"
-                  margin={{ top: 4, right: 20, left: 10, bottom: 4 }}
-                >
-                  <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" horizontal={false} />
-                  <XAxis
-                    type="number"
-                    tick={{ fill: "#94a3b8", fontSize: 10 }}
-                    tickFormatter={(v) => `$${Math.round(v / 1000)}k`}
-                  />
-                  <YAxis
-                    type="category"
-                    dataKey="role_family"
-                    width={150}
-                    tick={{ fill: "#e2e8f0", fontSize: 11 }}
-                  />
+                <BarChart data={overview.role_benchmarks.slice(0, 10)} layout="vertical" margin={{ top: 4, right: 20, left: 10, bottom: 4 }}>
+                  <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" horizontal={false} />
+                  <XAxis type="number" tick={{ fill: "#6b7280", fontSize: 10 }} tickFormatter={(v) => `$${Math.round(v / 1000)}k`} />
+                  <YAxis type="category" dataKey="role_family" width={150} tick={{ fill: "#374151", fontSize: 11 }} />
                   <Tooltip
-                    contentStyle={{ backgroundColor: "#0f172a", borderColor: "#334155", borderRadius: "8px", fontSize: "12px" }}
+                    contentStyle={{ backgroundColor: "#ffffff", borderColor: "#d1d5db", borderRadius: "8px", fontSize: "12px", color: "#111827" }}
                     formatter={(v) => [formatUSD(Number(v)), "Median Salary"]}
                   />
-                  <Bar dataKey="median_salary_usd" fill="#6366f1" radius={[0, 5, 5, 0]} />
+                  <Bar dataKey="median_salary_usd" fill="#2563eb" radius={[0, 4, 4, 0]} />
                 </BarChart>
               </ResponsiveContainer>
             </div>
-          </div>
+          </Card>
 
-          <div className="rounded-2xl border border-slate-800 bg-slate-900/60 p-5">
-            <h3 className="text-sm font-semibold text-white mb-3">
-              Highest-Paying Canonical Skills (Min 40 Postings)
+          <Card>
+            <h3 className="text-sm font-semibold text-neutral-900 mb-3">
+              Highest-Paying Skills (Min 40 Postings)
             </h3>
-            <div className="space-y-2 max-h-72 overflow-y-auto pr-1">
+            <div className="divide-y divide-neutral-100 max-h-72 overflow-y-auto pr-1">
               {overview.top_paying_skills.slice(0, 12).map((sk, idx) => (
-                <div
-                  key={sk.skill}
-                  className="flex items-center justify-between rounded-lg border border-slate-800/80 bg-slate-950/60 px-3 py-2"
-                >
+                <div key={sk.skill} className="flex items-center justify-between py-2.5">
                   <div className="flex items-center gap-2.5 min-w-0">
-                    <span className="text-[11px] font-mono text-slate-500 w-5">
-                      #{idx + 1}
-                    </span>
-                    <span className="text-xs font-medium text-white truncate">
-                      {sk.skill}
-                    </span>
+                    <span className="text-[11px] font-mono text-neutral-400 w-5">#{idx + 1}</span>
+                    <span className="text-xs font-medium text-neutral-900 truncate">{sk.skill}</span>
                   </div>
                   <div className="flex items-center gap-3 shrink-0">
-                    <span className="text-[11px] text-slate-500">
-                      {sk.job_count} jobs
-                    </span>
-                    <span className="text-xs font-mono font-semibold text-emerald-300">
+                    <span className="text-[11px] text-neutral-500">{sk.job_count} jobs</span>
+                    <span className="text-xs font-mono font-semibold text-emerald-700">
                       {formatUSD(sk.median_salary_usd)}
                     </span>
                   </div>
                 </div>
               ))}
             </div>
-          </div>
+          </Card>
         </div>
       )}
-    </div>
-  );
-}
-
-function KpiBox({
-  label,
-  value,
-  sub,
-  icon,
-}: {
-  label: string;
-  value: string;
-  sub: string;
-  icon: React.ReactNode;
-}) {
-  return (
-    <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
-      <div className="flex items-center justify-between text-xs text-slate-400">
-        <span>{label}</span>
-        {icon}
-      </div>
-      <p className="text-lg font-bold text-white mt-1.5 truncate">{value}</p>
-      <p className="text-[11px] text-slate-500 mt-0.5 truncate">{sub}</p>
     </div>
   );
 }
